@@ -106,14 +106,14 @@ main:focus{outline:none}
 .for{margin-top:40px;padding-top:22px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 22px}
 .for p{font-size:14px;color:var(--muted);flex-basis:100%}
 .for span{font:600 clamp(19px,1.8vw,22px)/1.2 var(--f-head);letter-spacing:-.01em;color:var(--forest)}
-.stage{position:relative;justify-self:end;width:min(100%,470px);padding-bottom:12%}
+.stage{position:relative;justify-self:end;width:min(100%,470px)}
 .stage .main{aspect-ratio:4/5}
 .stage .main img{object-position:45% 40%}
 .stage .dot{position:absolute;left:-14%;bottom:0;width:46%;aspect-ratio:1;border-radius:50%;border:8px solid var(--bg);box-shadow:0 30px 60px -30px rgba(30,50,35,.45)}
 .stage .dot img{object-position:50% 18%}
 .stage .note{position:absolute;right:-4%;top:9%;background:var(--paper);border-radius:16px;padding:12px 16px;box-shadow:0 24px 48px -28px rgba(30,50,35,.5);font-size:14px;line-height:1.3;color:var(--muted)}
 .stage .note b{display:block;font:700 19px/1.1 var(--f-head);color:var(--ink)}
-@media (max-width:900px){.hero-grid{grid-template-columns:1fr}.stage{justify-self:center;width:min(86%,420px);margin-top:8px}.stage .dot{left:-10%}}
+@media (max-width:900px){.hero{padding-top:16px}.hero-grid{grid-template-columns:1fr;gap:28px}.stage{order:-1;justify-self:stretch;width:100%;padding:0}.stage .main{aspect-ratio:auto;height:min(46svh,440px);border-radius:999px 999px 24px 24px}.stage .main img{object-position:45% 35%}.stage .note{right:12px;top:auto;bottom:14px}.hero h1{margin-top:14px;font-size:clamp(40px,11vw,56px)}.hero .lead{margin-top:18px}.ctas{margin-top:26px}.for{margin-top:30px}}
 
 /* Especialidades */
 .intro{display:grid;grid-template-columns:1fr 1fr;gap:28px clamp(32px,6vw,88px);align-items:end}
@@ -158,7 +158,7 @@ main:focus{outline:none}
 /* Quem somos */
 .about{display:grid;grid-template-columns:5fr 6fr;gap:clamp(36px,6vw,96px);align-items:center}
 .about>*{min-width:0}
-.ring{position:relative;width:min(100%,380px);justify-self:center}
+.ring{position:relative;width:min(100%,320px);justify-self:center}
 .ring .ph{aspect-ratio:1;border-radius:50%;background:#8fa88a}
 .ring .ph img{object-position:52% 0%;transform:scale(1.02)}
 .ring::after{content:"";position:absolute;inset:-14px;border-radius:50%;border:2px solid var(--sage);opacity:.55;pointer-events:none}
@@ -172,14 +172,14 @@ main:focus{outline:none}
 .person a{font:600 14px/1 var(--f-body);color:var(--sage-600);text-decoration:none;justify-self:end}
 .person a:hover{text-decoration:underline}
 .person span{grid-column:1/-1;font-size:15px;color:var(--muted);line-height:1.45}
-@media (max-width:900px){.about{grid-template-columns:1fr}.ring{width:min(80%,340px)}.ring .yrs{width:92px;height:92px;right:-8%;bottom:-8%}.yrs b{font-size:27px}}
+@media (max-width:900px){.about{grid-template-columns:1fr}.ring{width:min(72%,280px)}.ring .yrs{width:92px;height:92px;right:-8%;bottom:-8%}.yrs b{font-size:27px}}
 
 /* Galeria */
 .gallery{display:grid;grid-template-columns:2fr 1fr 1fr;gap:16px;margin-top:clamp(44px,5vw,64px)}
 .gallery .ph{border-radius:24px}
 .gallery .wide{aspect-ratio:720/560}
-.gallery .tall{height:100%}
-.gallery .tall:nth-child(2){border-radius:var(--arch)}
+.gallery .tall{position:relative;min-height:240px}
+.gallery .tall img{position:absolute;inset:0}
 @media (max-width:760px){.gallery{grid-template-columns:1fr 1fr}.gallery .wide{grid-column:1/-1}.gallery .tall{aspect-ratio:3/4.4}}
 .ig-line{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;margin-top:24px;color:var(--muted);font-size:16px}
 
@@ -272,7 +272,6 @@ footer a:hover{color:#fff}
   @keyframes rise{from{opacity:.001;translate:0 22px}}
   .stage .main{animation:open 1.3s var(--ease) both .15s}
   @keyframes open{from{clip-path:inset(100% 0 0 0 round 999px 999px 28px 28px)}to{clip-path:inset(0 0 0 0 round 999px 999px 28px 28px)}}
-  .stage .dot{animation:pop .9s var(--ease) both .7s}
   .stage .note{animation:rise .9s var(--ease) both .95s}
   @keyframes pop{from{opacity:0;scale:.85}}
 }
@@ -321,7 +320,6 @@ footer a:hover{color:#fff}
       </div>
       <div class="stage">
         <figure class="ph arch main"><img src="/assets/treino-forca.webp" alt="Igor Vieira treinando levantamento com barra no estúdio do Espaço Humanae" width="529" height="940" fetchpriority="high"></figure>
-        <figure class="ph dot"><img src="/assets/igor-paciente.webp" alt="Igor Vieira e paciente sorrindo com medalhas de corrida" width="704" height="939"></figure>
         <div class="note"><b>2 anos</b>cuidando de BH</div>
       </div>
     </div>
@@ -418,7 +416,7 @@ footer a:hover{color:#fff}
       <h2 class="h2">Por dentro do Humanae.</h2>
       <div class="gallery">
         <figure class="ph wide"><img src="/assets/studio.webp" alt="Estúdio de treino do Espaço Humanae, com o nome da clínica na parede verde" loading="lazy" width="720" height="560"></figure>
-        <figure class="ph tall"><img src="/assets/soroterapia.webp" alt="Paciente recebendo protocolo injetável na sala de fisioterapia" loading="lazy" width="704" height="939" style="object-position:62% 50%"></figure>
+        <figure class="ph tall"><img src="/assets/treino-funcional.webp" alt="Paciente em treino funcional com elástico no estúdio" loading="lazy" width="529" height="940" style="object-position:45% 60%"></figure>
         <figure class="ph tall"><img src="/assets/corrida.webp" alt="Paciente em treino de corrida ao ar livre" loading="lazy" width="529" height="792"></figure>
       </div>
       <div class="ig-line"><span>Mais bastidores, dicas e resultados no nosso Instagram.</span><a class="btn btn-line" href="https://www.instagram.com/espacohumanae/" target="_blank" rel="noopener"><svg><use href="#ig"/></svg>@espacohumanae</a></div>
