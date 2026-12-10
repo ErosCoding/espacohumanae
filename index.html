@@ -5,68 +5,83 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Espaço Humanae | Clínica Integrativa em BH</title>
 <meta name="description" content="Clínica de saúde e movimento integrado no Dom Bosco, Belo Horizonte. Fisioterapia, quiropraxia, nutrição, personal trainer, psicologia e protocolos injetáveis no mesmo lugar.">
-<meta name="theme-color" content="#2f4a35">
+<meta name="theme-color" content="#f3f6ef">
 <meta property="og:title" content="Espaço Humanae | Clínica Integrativa em BH">
 <meta property="og:description" content="Fisioterapia, treino, nutrição e psicologia integrados. Espaço humanizado, especializado em você.">
-<meta property="og:image" content="/assets/logo-arvore.webp">
+<meta property="og:image" content="/assets/studio.webp">
 <meta property="og:type" content="website">
 <link rel="icon" type="image/png" href="/assets/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@500;600;700;800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&family=Instrument+Serif:ital@1&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@500;600;700;800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&display=swap">
 <style>
+/*
+  Direção: a árvore do logo é o fio condutor. Ela fica fixa ao fundo e as folhas
+  nascem conforme a pessoa desce a página; no fim, aparece inteira.
+  Molduras repetem as formas do logo: arco (copa) para retratos, círculo (selo) para detalhe.
+*/
 :root{
-  --cream:#f7f8f2;
+  --bg:#f3f6ef;
   --paper:#ffffff;
-  --sage-50:#eef3e6;
-  --sage-100:#dfe9cf;
+  --sage-50:#e7eee0;
   --leaf:#bcd39c;
   --sage:#7d9b76;
-  --sage-600:#5f7d59;
+  --sage-600:#5a7854;
   --forest:#2f4a35;
-  --forest-900:#1f3324;
-  --ink:#1b241d;
-  --muted:#5e6b60;
-  --line:rgba(27,36,29,.1);
+  --forest-900:#1e3223;
+  --ink:#18221a;
+  --muted:#56645a;
+  --line:rgba(24,34,26,.12);
   --f-head:"League Spartan","Helvetica Neue",Arial,sans-serif;
   --f-body:"DM Sans","Helvetica Neue",Arial,sans-serif;
-  --f-accent:"Instrument Serif",Georgia,serif;
   --ease:cubic-bezier(.2,.8,.2,1);
+  --arch:999px 999px 28px 28px;
   color-scheme:light;
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--cream);color:var(--ink);font:400 17px/1.65 var(--f-body);-webkit-font-smoothing:antialiased;overflow-x:hidden}
-[hidden]{display:none!important}
+html{scroll-behavior:smooth;background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.65 var(--f-body);-webkit-font-smoothing:antialiased;overflow-x:hidden}
 a{color:inherit}
 img{max-width:100%;display:block}
 p{margin:0}
-h1,h2,h3{font-family:var(--f-head);font-weight:700;line-height:1.02;margin:0;letter-spacing:-.02em;text-wrap:balance}
-em.acc{font-family:var(--f-accent);font-style:italic;font-weight:400;letter-spacing:0;color:var(--sage-600)}
-.wrap{width:100%;max-width:1200px;margin:0 auto;padding-inline:max(16px,env(safe-area-inset-left,0px))}
-section{padding-block:clamp(72px,10vw,128px)}
+h1,h2,h3{font-family:var(--f-head);font-weight:700;line-height:1;margin:0;letter-spacing:-.025em;text-wrap:balance}
+.wrap{width:100%;max-width:1200px;margin:0 auto;padding-inline:max(20px,env(safe-area-inset-left,0px))}
+section{padding-block:clamp(80px,11vw,140px)}
+main{position:relative;z-index:1}
 :focus-visible{outline:2px solid var(--sage-600);outline-offset:3px}
-.tag{display:inline-flex;align-items:center;gap:10px;font:600 12px/1 var(--f-body);letter-spacing:.18em;text-transform:uppercase;color:var(--sage-600)}
-.tag::before{content:"";width:22px;height:2px;border-radius:2px;background:var(--leaf)}
-.h2{font-size:clamp(38px,5.4vw,68px);margin-top:16px}
-.lead{color:var(--muted);max-width:38em;margin-top:18px;font-size:clamp(17px,1.5vw,19px)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 26px;border-radius:999px;font:600 16px/1 var(--f-body);text-decoration:none;border:1.5px solid transparent;cursor:pointer;white-space:nowrap;transition:transform .25s var(--ease),background .2s,border-color .2s,color .2s}
+.h2{font-size:clamp(40px,5.6vw,72px);max-width:14ch}
+.lead{color:var(--muted);max-width:36em;margin-top:22px;font-size:clamp(17px,1.5vw,19px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 26px;border-radius:999px;font:600 16px/1 var(--f-body);text-decoration:none;border:1.5px solid transparent;cursor:pointer;white-space:nowrap;transition:background .2s,border-color .2s,color .2s}
 .btn svg{width:20px;height:20px;flex:none}
 .btn-main{background:var(--forest);color:#fff}
-.btn-main:hover{background:var(--forest-900);transform:translateY(-2px)}
-.btn-line{border-color:rgba(27,36,29,.2);color:var(--ink);background:transparent}
-.btn-line:hover{border-color:var(--forest);transform:translateY(-2px)}
-.btn .arr{transition:translate .25s var(--ease)}
-.btn:hover .arr{translate:4px 0}
+.btn-main:hover{background:var(--forest-900)}
+.btn-line{border-color:rgba(24,34,26,.22);color:var(--ink)}
+.btn-line:hover{border-color:var(--forest);background:rgba(255,255,255,.5)}
+.ph{margin:0;overflow:hidden;background:var(--sage-50)}
+.ph img{width:100%;height:100%;object-fit:cover}
+.arch{border-radius:var(--arch)}
+
+/* Árvore de fundo */
+.grove{position:fixed;z-index:0;right:max(-60px,-3vw);bottom:-3vh;height:min(94vh,880px);aspect-ratio:711/795;color:var(--sage-600);--lf:var(--sage);opacity:.13;pointer-events:none}
+.grove svg{width:100%;height:100%;overflow:visible}
+.grove .canopy{transform-box:view-box;transform-origin:355px 520px;transform:rotate(var(--sw,0deg))}
+.grove .canopy path{transform-box:fill-box;transform-origin:50% 50%;transform:scale(0);opacity:0}
+.grove .canopy path.on{transform:none;opacity:1}
+@media (prefers-reduced-motion:no-preference){
+  .grove .canopy path{transition:transform .9s var(--ease),opacity .6s}
+  .grove .trunk{animation:grow 1.6s var(--ease) both .2s}
+  @keyframes grow{from{clip-path:inset(100% 0 0 0)}to{clip-path:inset(0 0 0 0)}}
+}
+@media (max-width:900px){.grove{right:-34vw;height:72vh;opacity:.1}}
 
 /* Nav */
-.nav{position:sticky;top:0;z-index:50;background:rgba(247,248,242,.88);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid transparent;transition:border-color .3s}
+.nav{position:sticky;top:0;z-index:50;background:rgba(243,246,239,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid transparent;transition:border-color .3s}
 .nav.scrolled{border-color:var(--line)}
 .nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:76px}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
-.brand img{width:46px;height:46px}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none}
+.brand svg{width:40px;height:44px;color:var(--forest);--lf:var(--sage);flex:none}
 .brand b{display:block;font:800 21px/.9 var(--f-head);letter-spacing:-.02em}
-.brand small{display:block;margin-top:4px;font:500 11px/1 var(--f-body);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.brand small{display:block;margin-top:5px;font:500 13px/1 var(--f-body);color:var(--muted)}
 .links{display:flex;gap:30px;font:500 15px/1 var(--f-body)}
 .links a{text-decoration:none;color:var(--muted);transition:color .2s}
 .links a:hover{color:var(--ink)}
@@ -75,170 +90,158 @@ section{padding-block:clamp(72px,10vw,128px)}
 @media (max-width:460px){.nav .btn span{display:none}.nav .btn{padding:0 14px}.brand small{display:none}}
 
 /* Hero */
-.hero{position:relative;overflow:hidden;padding-block:clamp(36px,6vw,84px) clamp(64px,8vw,110px)}
-.hero::before{content:"";position:absolute;z-index:-1;right:-12vw;top:-14vw;width:58vw;height:58vw;max-width:820px;max-height:820px;border-radius:50%;background:radial-gradient(circle,var(--sage-100),transparent 68%)}
-.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(32px,5vw,72px);align-items:center}
+.hero{padding-block:clamp(40px,6vw,88px) clamp(80px,9vw,120px)}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(36px,6vw,88px);align-items:center}
 .hero-grid>*{min-width:0}
-.pill{display:inline-flex;align-items:center;gap:10px;padding:8px 16px 8px 10px;border-radius:999px;background:var(--paper);border:1px solid var(--line);font:500 14px/1.2 var(--f-body);color:var(--muted)}
-.pill i{width:9px;height:9px;border-radius:50%;background:#3fae6a;flex:none}
-.hero h1{font-size:clamp(48px,6.8vw,96px);margin-top:24px}
-.hero h1 .w{display:inline-block}
-.hero .lead{margin-top:22px;font-size:clamp(18px,1.6vw,20px);color:#45524a}
-.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
-.pains{display:flex;flex-wrap:wrap;gap:10px;margin-top:34px}
-.pains span{display:inline-flex;align-items:center;gap:8px;padding:9px 14px;border-radius:12px;background:var(--sage-50);font:500 14px/1 var(--f-body);color:var(--forest)}
-.pains span::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--sage)}
-.collage{position:relative;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:auto auto;gap:14px;max-width:540px;justify-self:center;width:100%}
-.collage figure{margin:0;overflow:hidden;border-radius:26px;background:var(--sage-100)}
-.collage img{width:100%;height:100%;object-fit:cover}
-.collage .a{grid-row:span 2;aspect-ratio:9/14;border-radius:200px 200px 26px 26px}
-.collage .b{aspect-ratio:1/1}
-.collage .c{aspect-ratio:1/1}
-.collage .seal{position:absolute;left:-18px;bottom:22%;display:flex;align-items:center;gap:12px;padding:12px 18px 12px 12px;border-radius:18px;background:var(--paper);box-shadow:0 22px 44px -26px rgba(31,51,36,.45);border:1px solid var(--line)}
-.seal img{width:44px;height:44px}
-.seal b{display:block;font:700 18px/1 var(--f-head)}
-.seal span{font-size:13px;color:var(--muted)}
-@media (max-width:900px){.hero-grid{grid-template-columns:1fr}.collage{max-width:460px;margin-top:8px}.collage .seal{left:-4px}}
-
-/* Faixa */
-.band{background:var(--forest);color:#fff;overflow:hidden}
-.band .track{display:flex;width:max-content}
-.band span{display:flex;align-items:center;gap:28px;padding:18px 14px;font:600 clamp(20px,2.2vw,26px)/1 var(--f-head);white-space:nowrap;letter-spacing:-.01em}
-.band span::after{content:"";width:8px;height:8px;border-radius:50%;background:var(--leaf)}
-@media (prefers-reduced-motion:no-preference){.band .track{animation:marq 42s linear infinite}@keyframes marq{to{translate:-50% 0}}}
+.where{display:flex;align-items:center;gap:10px;font:500 15px/1.3 var(--f-body);color:var(--sage-600)}
+.where svg{width:18px;height:18px;flex:none}
+.hero h1{font-size:clamp(50px,7vw,100px);margin-top:22px;max-width:11ch}
+.hero h1 .l{display:block}
+.hero .lead{margin-top:26px;font-size:clamp(18px,1.6vw,20px);color:#455248}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.for{margin-top:40px;padding-top:22px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 22px}
+.for p{font-size:14px;color:var(--muted);flex-basis:100%}
+.for span{font:600 clamp(19px,1.8vw,22px)/1.2 var(--f-head);letter-spacing:-.01em;color:var(--forest)}
+.stage{position:relative;justify-self:end;width:min(100%,470px);padding-bottom:12%}
+.stage .main{aspect-ratio:4/5}
+.stage .main img{object-position:45% 40%}
+.stage .dot{position:absolute;left:-14%;bottom:0;width:46%;aspect-ratio:1;border-radius:50%;border:8px solid var(--bg);box-shadow:0 30px 60px -30px rgba(30,50,35,.45)}
+.stage .dot img{object-position:50% 18%}
+.stage .note{position:absolute;right:-4%;top:9%;background:var(--paper);border-radius:16px;padding:12px 16px;box-shadow:0 24px 48px -28px rgba(30,50,35,.5);font-size:14px;line-height:1.3;color:var(--muted)}
+.stage .note b{display:block;font:700 19px/1.1 var(--f-head);color:var(--ink)}
+@media (max-width:900px){.hero-grid{grid-template-columns:1fr}.stage{justify-self:center;width:min(86%,420px);margin-top:8px}.stage .dot{left:-10%}}
 
 /* Especialidades */
-.areas{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:56px}
-.area{position:relative;overflow:hidden;padding:clamp(26px,3vw,40px);border-radius:28px;background:var(--paper);border:1px solid var(--line);min-width:0}
-.area.dark{background:var(--forest);color:#fff;border-color:transparent}
-.area .k{font:600 12px/1 var(--f-body);letter-spacing:.16em;text-transform:uppercase;color:var(--sage-600)}
-.area.dark .k{color:var(--leaf)}
-.area h3{font-size:clamp(30px,3vw,40px);margin-top:12px}
-.area p.d{margin-top:10px;color:var(--muted)}
-.area.dark p.d{color:#c9d6c8}
-.list{list-style:none;padding:0;margin:26px 0 0;display:grid;gap:0}
-.list li{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:15px 0;border-top:1px solid var(--line);font:600 18px/1.25 var(--f-head);letter-spacing:-.01em}
-.area.dark .list li{border-color:rgba(255,255,255,.14)}
+.intro{display:grid;grid-template-columns:1fr 1fr;gap:28px clamp(32px,6vw,88px);align-items:end}
+.intro .lead{margin-top:0}
+@media (max-width:880px){.intro{grid-template-columns:1fr}}
+.spec{display:grid;grid-template-columns:5fr 6fr;gap:clamp(32px,6vw,96px);align-items:center;margin-top:clamp(64px,8vw,110px)}
+.spec>*{min-width:0}
+.spec .ph{aspect-ratio:4/5;max-width:460px;width:100%}
+.spec.flip .ph{order:2;justify-self:end}
+.spec h3{font-size:clamp(32px,3.4vw,46px);max-width:13ch}
+.spec .area{display:block;font:600 15px/1 var(--f-body);color:var(--sage-600);margin-bottom:16px}
+.spec .d{margin-top:16px;color:var(--muted);max-width:32em}
+.list{list-style:none;padding:0;margin:28px 0 0;max-width:520px}
+.list li{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:14px 0;border-top:1px solid var(--line);font:600 19px/1.25 var(--f-head);letter-spacing:-.01em}
+.list li:last-child{border-bottom:1px solid var(--line)}
 .list li small{font:400 14px/1.3 var(--f-body);color:var(--muted);letter-spacing:0;text-align:right}
-.area.dark .list li small{color:#b5c5b3}
-.inj{grid-column:1/-1;display:grid;grid-template-columns:.9fr 1.1fr;gap:0;padding:0}
-.inj .txt{padding:clamp(26px,3vw,44px)}
-.inj figure{margin:0;height:420px}
-.inj figure img{width:100%;height:100%;object-fit:cover}
-.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
-.chips span{padding:10px 14px;border-radius:12px;background:var(--sage-50);color:var(--forest);font:600 15px/1 var(--f-body)}
-@media (max-width:880px){.areas{grid-template-columns:1fr}.inj{grid-template-columns:1fr}.inj figure{height:300px}}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.chips span{padding:11px 16px;border-radius:999px;background:var(--paper);border:1px solid var(--line);color:var(--forest);font:600 15px/1 var(--f-body)}
+@media (max-width:880px){.spec{grid-template-columns:1fr}.spec .ph,.spec.flip .ph{order:0;justify-self:center;max-width:420px}}
 
 /* Método */
-.method{background:var(--sage-50)}
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:56px;counter-reset:s}
-.step{position:relative;padding:28px 24px;border-radius:24px;background:var(--paper);min-width:0}
-.step::before{counter-increment:s;content:"0" counter(s);display:block;font:800 15px/1 var(--f-head);color:var(--sage-600);letter-spacing:.06em}
-.step h3{font-size:26px;margin-top:22px}
-.step p{margin-top:10px;color:var(--muted);font-size:16px}
-.offer{margin-top:22px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px;padding:24px clamp(22px,3vw,34px);border-radius:24px;background:var(--forest);color:#fff}
-.offer b{display:block;font:700 clamp(22px,2.2vw,28px)/1.1 var(--f-head)}
-.offer span{color:#c9d6c8;font-size:15px}
+.steps{list-style:none;padding:0;margin:clamp(48px,6vw,72px) 0 0;display:grid;grid-template-columns:repeat(4,1fr);gap:28px;position:relative}
+.steps::before{content:"";position:absolute;left:22px;right:22px;top:22px;height:2px;background:linear-gradient(90deg,var(--sage),var(--leaf))}
+.steps li{position:relative;min-width:0}
+.steps .n{display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:var(--forest);color:#fff;font:700 18px/1 var(--f-head);box-shadow:0 0 0 7px var(--bg)}
+.steps h3{font-size:26px;margin-top:24px}
+.steps p{margin-top:10px;color:var(--muted);font-size:16px;max-width:24ch}
+@media (max-width:900px){
+  .steps{grid-template-columns:1fr;gap:34px;padding-left:2px}
+  .steps::before{left:22px;right:auto;top:22px;bottom:22px;width:2px;height:auto;background:linear-gradient(var(--sage),var(--leaf))}
+  .steps li{display:grid;grid-template-columns:46px 1fr;column-gap:22px}
+  .steps h3{margin-top:8px}
+  .steps p{grid-column:2;max-width:none}
+}
+.offer{margin-top:clamp(48px,6vw,72px);display:grid;grid-template-columns:1fr auto;align-items:center;gap:22px 40px;padding:clamp(26px,3.4vw,44px);border-radius:32px;background:var(--forest);color:#fff}
+.offer b{display:block;font:700 clamp(26px,2.6vw,34px)/1.05 var(--f-head);letter-spacing:-.02em;max-width:18ch}
+.offer span{display:block;margin-top:10px;color:#c9d6c8;font-size:16px;max-width:40em}
 .offer .btn-main{background:#fff;color:var(--forest)}
-.offer .btn-main:hover{background:var(--sage-100)}
-@media (max-width:960px){.steps{grid-template-columns:1fr 1fr}}
-@media (max-width:560px){.steps{grid-template-columns:1fr}.offer .btn{width:100%}}
+.offer .btn-main:hover{background:var(--sage-50)}
+@media (max-width:760px){.offer{grid-template-columns:1fr}.offer .btn{width:100%}}
 
 /* Quem somos */
-.about{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,5vw,80px);align-items:center}
+.about{display:grid;grid-template-columns:5fr 6fr;gap:clamp(36px,6vw,96px);align-items:center}
 .about>*{min-width:0}
-.about figure{margin:0;position:relative}
-.about figure .ph{border-radius:28px;overflow:hidden;background:var(--sage-100);aspect-ratio:650/349}
-.about figure .ph img{width:100%;height:100%;object-fit:cover}
-.about figure .yrs{position:absolute;right:-10px;bottom:-26px;padding:16px 20px;border-radius:20px;background:var(--leaf);color:var(--forest-900)}
-.yrs b{display:block;font:800 42px/.9 var(--f-head)}
-.yrs span{font:600 13px/1.2 var(--f-body)}
-.people{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:30px}
-.person{padding:20px;border-radius:20px;background:var(--paper);border:1px solid var(--line)}
-.person b{display:block;font:700 21px/1.1 var(--f-head)}
-.person span{display:block;margin-top:6px;font-size:14px;color:var(--muted);line-height:1.45}
-.person a{display:inline-block;margin-top:10px;font:600 14px/1 var(--f-body);color:var(--sage-600);text-decoration:none}
+.ring{position:relative;width:min(100%,380px);justify-self:center}
+.ring .ph{aspect-ratio:1;border-radius:50%;background:#8fa88a}
+.ring .ph img{object-position:52% 0%;transform:scale(1.02)}
+.ring::after{content:"";position:absolute;inset:-14px;border-radius:50%;border:2px solid var(--sage);opacity:.55;pointer-events:none}
+.ring .yrs{position:absolute;right:-6%;bottom:-6%;width:112px;height:112px;border-radius:50%;display:grid;place-content:center;text-align:center;background:var(--leaf);color:var(--forest-900);box-shadow:0 0 0 7px var(--bg)}
+.yrs b{display:block;font:800 34px/.9 var(--f-head)}
+.yrs span{font:600 12px/1.2 var(--f-body)}
+.people{margin-top:34px;display:grid;gap:0;max-width:540px}
+.person{display:grid;grid-template-columns:1fr auto;gap:4px 18px;align-items:baseline;padding:18px 0;border-top:1px solid var(--line)}
+.person:last-child{border-bottom:1px solid var(--line)}
+.person b{font:700 22px/1.1 var(--f-head);letter-spacing:-.01em}
+.person a{font:600 14px/1 var(--f-body);color:var(--sage-600);text-decoration:none;justify-self:end}
 .person a:hover{text-decoration:underline}
-@media (max-width:900px){.about{grid-template-columns:1fr}.about figure .yrs{right:10px}}
-@media (max-width:480px){.people{grid-template-columns:1fr}}
+.person span{grid-column:1/-1;font-size:15px;color:var(--muted);line-height:1.45}
+@media (max-width:900px){.about{grid-template-columns:1fr}.ring{width:min(80%,340px)}.ring .yrs{width:92px;height:92px;right:-8%;bottom:-8%}.yrs b{font-size:27px}}
 
 /* Galeria */
-.gallery-sec{padding-top:0}
-.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:44px}
-.gallery figure{margin:0;overflow:hidden;border-radius:22px;aspect-ratio:3/4;background:var(--sage-100)}
-.gallery figure.tall{grid-row:span 2;aspect-ratio:auto}
-.gallery img{width:100%;height:100%;object-fit:cover;transition:scale .8s var(--ease)}
-.gallery figure:hover img{scale:1.04}
-@media (max-width:700px){.gallery{grid-template-columns:1fr 1fr}.gallery figure:first-child{grid-column:1/-1;aspect-ratio:4/3}}
-.ig-line{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;margin-top:22px;color:var(--muted);font-size:15px}
+.gallery{display:grid;grid-template-columns:2fr 1fr 1fr;gap:16px;margin-top:clamp(44px,5vw,64px)}
+.gallery .ph{border-radius:24px}
+.gallery .wide{aspect-ratio:720/560}
+.gallery .tall{height:100%}
+.gallery .tall:nth-child(2){border-radius:var(--arch)}
+@media (max-width:760px){.gallery{grid-template-columns:1fr 1fr}.gallery .wide{grid-column:1/-1}.gallery .tall{aspect-ratio:3/4.4}}
+.ig-line{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;margin-top:24px;color:var(--muted);font-size:16px}
 
 /* Local */
-.local{background:var(--paper)}
-.local-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(28px,4vw,56px);align-items:stretch}
+.local-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(32px,5vw,72px);align-items:stretch}
 .local-grid>*{min-width:0}
-.info{display:grid;gap:14px;margin-top:30px}
-.info div{display:flex;gap:14px;align-items:flex-start;padding:18px;border-radius:18px;background:var(--cream)}
+.info{display:grid;margin-top:34px}
+.info div{display:flex;gap:16px;align-items:flex-start;padding:18px 0;border-top:1px solid var(--line)}
+.info div:last-child{border-bottom:1px solid var(--line)}
 .info svg{width:24px;height:24px;flex:none;color:var(--sage-600);margin-top:2px}
-.info b{display:block;font:700 18px/1.2 var(--f-head)}
+.info b{display:block;font:700 19px/1.2 var(--f-head)}
 .info span{color:var(--muted);font-size:15px}
-.map{border-radius:28px;overflow:hidden;min-height:380px;background:var(--sage-100);border:1px solid var(--line)}
-.map iframe{display:block;width:100%;height:100%;min-height:380px;border:0}
+.map{border-radius:32px;overflow:hidden;min-height:400px;background:var(--sage-50);border:1px solid var(--line)}
+.map iframe{display:block;width:100%;height:100%;min-height:400px;border:0}
 @media (max-width:880px){.local-grid{grid-template-columns:1fr}}
 
 /* FAQ */
-.faq{max-width:860px;margin-top:40px;border-top:1px solid var(--line)}
+.faq{max-width:860px;margin-top:44px;border-top:1px solid var(--line)}
 .faq details{border-bottom:1px solid var(--line)}
-.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 0;font:600 clamp(19px,1.9vw,23px)/1.25 var(--f-head);letter-spacing:-.01em}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:24px 0;font:600 clamp(20px,2vw,24px)/1.25 var(--f-head);letter-spacing:-.01em}
 .faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"+";flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--sage-50);font:400 22px/1 var(--f-body);color:var(--forest);transition:rotate .3s var(--ease)}
+.faq summary::after{content:"";flex:none;width:36px;height:36px;border-radius:50%;background:var(--paper) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%232f4a35' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M12 6v12M6 12h12'/%3E%3C/svg%3E") center/18px no-repeat;border:1px solid var(--line);transition:rotate .3s var(--ease)}
 .faq details[open] summary::after{rotate:45deg}
-.faq details p{padding:0 0 22px;color:var(--muted);max-width:44em}
+.faq details p{padding:0 0 24px;color:var(--muted);max-width:44em}
 
 /* Final */
-.final{position:relative;overflow:hidden;background:var(--forest);color:#fff;text-align:center}
-.final .tree{position:absolute;left:50%;top:50%;translate:-50% -50%;width:min(80vw,680px);opacity:.07;pointer-events:none}
-.final .tag{color:var(--leaf);justify-content:center}
-.final .tag::before{background:var(--leaf)}
-.final h2{font-size:clamp(44px,7vw,96px);margin-top:18px}
-.final h2 em.acc{color:var(--leaf)}
-.final .lead{margin-inline:auto;color:#c9d6c8}
-.final .ctas{justify-content:center}
+.final{position:relative;overflow:hidden;background:var(--forest);color:#fff}
+.final-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.final-grid>*{min-width:0}
+.final h2{font-size:clamp(44px,6.4vw,88px);max-width:12ch}
+.final .lead{color:#c9d6c8}
 .final .btn-main{background:#fff;color:var(--forest)}
-.final .btn-main:hover{background:var(--sage-100)}
+.final .btn-main:hover{background:var(--sage-50)}
 .final .btn-line{color:#fff;border-color:rgba(255,255,255,.35)}
-.final .btn-line:hover{border-color:#fff}
-.final .wrap{position:relative}
+.final .btn-line:hover{border-color:#fff;background:transparent}
+.final .full{width:100%;max-width:440px;justify-self:center;aspect-ratio:711/795;color:#4b6a50;--lf:var(--leaf)}
+@media (max-width:860px){.final-grid{grid-template-columns:1fr}.final .full{max-width:300px;order:-1;opacity:.9}}
 
-footer{background:var(--forest-900);color:#b5c5b3;padding-block:34px 110px;font-size:14px}
+footer{position:relative;z-index:1;background:var(--forest-900);color:#b5c5b3;padding-block:36px 112px;font-size:14px}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px}
+footer .brand svg{color:#9fb89a;--lf:var(--leaf)}
 footer .brand b{color:#fff}
 footer .brand small{color:#b5c5b3}
 footer a{text-decoration:none}
 footer a:hover{color:#fff}
-.flinks{display:flex;flex-wrap:wrap;gap:18px}
+.flinks{display:flex;flex-wrap:wrap;gap:20px}
 
-/* WhatsApp flutuante */
+/* Barra de agendamento */
 .dock{position:fixed;left:0;right:0;bottom:0;z-index:55;padding:12px max(16px,env(safe-area-inset-right,0px)) calc(12px + env(safe-area-inset-bottom,0px));display:flex;justify-content:center;pointer-events:none;translate:0 130%;transition:translate .5s var(--ease)}
 .dock.show{translate:0 0}
-.dock .inner{pointer-events:auto;display:flex;align-items:center;gap:14px;padding:8px 8px 8px 12px;border-radius:999px;background:rgba(255,255,255,.95);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid var(--line);box-shadow:0 20px 40px -24px rgba(31,51,36,.45);max-width:100%}
-.dock img{width:34px;height:34px;flex:none}
+.dock .inner{pointer-events:auto;display:flex;align-items:center;gap:14px;padding:8px 8px 8px 16px;border-radius:999px;background:rgba(255,255,255,.95);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid var(--line);box-shadow:0 20px 40px -24px rgba(30,50,35,.45);max-width:100%}
 .dock p{font-size:14px;color:var(--muted);line-height:1.3}
 .dock p b{display:block;color:var(--ink)}
 .dock .btn{min-height:46px;padding:0 22px;font-size:15px}
-@media (max-width:520px){.dock p,.dock img{display:none}.dock .inner{width:100%;padding:8px}.dock .btn{flex:1}}
-
+@media (max-width:520px){.dock p{display:none}.dock .inner{width:100%;padding:8px}.dock .btn{flex:1}}
 @media (max-width:520px){.ctas .btn{flex:1 1 100%}footer .wrap{flex-direction:column;align-items:flex-start}}
 
-/* Entradas */
+/* Entrada do topo: um único momento */
 @media (prefers-reduced-motion:no-preference){
-  .js .reveal.pending{opacity:0;translate:0 26px}
-  .reveal{transition:opacity .9s var(--ease),translate .9s var(--ease);transition-delay:var(--d,0s)}
-  .load{animation:rise 1s var(--ease) both;animation-delay:var(--d,0s)}
-  @keyframes rise{from{opacity:.001;translate:0 18px}}
-  .hero h1 .w{animation:rise 1s var(--ease) both;animation-delay:var(--d,0s)}
-  .collage figure{animation:rise 1.1s var(--ease) both}
-  .collage .b{animation-delay:.15s}.collage .c{animation-delay:.3s}
-  .collage .seal{animation:rise 1s var(--ease) both .7s}
+  .hero h1 .l,.hero .where,.hero .lead,.hero .ctas,.hero .for{animation:rise 1s var(--ease) both;animation-delay:var(--d,0s)}
+  @keyframes rise{from{opacity:.001;translate:0 22px}}
+  .stage .main{animation:open 1.3s var(--ease) both .15s}
+  @keyframes open{from{clip-path:inset(100% 0 0 0 round 999px 999px 28px 28px)}to{clip-path:inset(0 0 0 0 round 999px 999px 28px 28px)}}
+  .stage .dot{animation:pop .9s var(--ease) both .7s}
+  .stage .note{animation:rise .9s var(--ease) both .95s}
+  @keyframes pop{from{opacity:0;scale:.85}}
 }
 </style>
 </head>
@@ -247,14 +250,16 @@ footer a:hover{color:#fff}
   <symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.55-3.7 8.24-8.24 8.24Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.16.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07s.89 2.4 1.01 2.56c.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28Z"/></symbol>
   <symbol id="ig" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></g></symbol>
   <symbol id="pin" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z"/></symbol>
-  <symbol id="clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></g></symbol>
+  <symbol id="treeSym" viewBox="0 0 711 795"><g class="trunk" fill="currentColor"><path d="M260 748C260 747 260 746 261 746C263 745 262 740 260 739C259 739 259 736 261 734C261 733 263 730 265 728C267 723 268 722 278 719C282 718 284 717 289 712C296 705 298 705 306 705C315 706 317 705 317 700C317 696 318 695 321 692C325 687 325 682 319 680C311 676 309 676 306 677C304 678 296 678 288 679C271 679 270 680 274 686C275 689 276 691 276 692C276 693 272 696 269 696C267 696 267 696 268 692C269 685 258 678 250 682C249 683 247 684 246 685C245 685 244 686 244 687C243 688 240 688 240 687C240 686 241 685 242 684C249 678 237 676 224 681C216 683 216 683 214 681C212 678 213 677 216 677C218 677 224 676 230 675C238 673 240 673 248 674C258 675 258 675 266 669C272 665 279 661 284 660C302 656 318 649 319 646C320 642 314 641 303 644C293 646 287 647 287 645C287 644 288 643 290 642C303 640 311 635 309 633C307 630 283 631 269 635C263 636 261 636 261 634C262 631 273 628 288 628C305 627 313 625 317 622C323 616 336 592 336 586C336 585 337 583 338 580C339 578 340 576 340 574C340 573 340 571 341 569C347 555 349 494 344 475C339 454 328 439 312 433C303 429 279 431 270 436C269 436 263 439 257 442C244 447 240 450 236 452C233 454 230 455 230 453C230 450 234 445 236 445C242 443 251 438 256 433C265 426 279 420 291 418C301 417 301 415 290 408C278 400 279 401 265 398C258 396 250 394 246 393C235 390 221 386 211 384C204 382 201 381 201 380C201 379 209 379 217 382C219 382 223 383 225 383C227 383 232 384 237 385C247 387 250 386 248 383C246 381 234 374 220 365C200 354 178 338 166 327C163 324 160 322 160 322C159 322 145 305 145 304C145 302 148 303 152 307C165 321 204 349 238 370C245 374 251 378 252 378C261 384 337 425 338 425C340 425 338 406 332 384C332 380 331 376 331 374C330 369 329 369 320 365C315 364 311 362 310 361C308 361 301 357 292 353C283 350 276 346 275 346C273 344 257 335 256 335C255 335 255 334 255 334C255 331 258 332 276 340C292 348 304 352 315 354C327 357 327 357 317 335C313 326 309 317 308 314C307 310 305 304 303 300C299 291 298 287 294 277C291 266 290 266 277 259C260 251 233 236 231 234C230 234 227 232 224 231C214 226 200 215 200 213C200 211 206 213 214 219C219 222 253 239 264 244C269 246 276 249 279 251C289 255 289 255 284 238C281 231 277 217 275 208C272 200 269 190 269 188C268 185 267 181 266 179C266 176 259 168 256 167C255 166 254 165 254 165C254 163 257 163 258 164C258 166 263 167 264 165C265 163 267 165 269 171C270 175 271 179 271 180C271 182 272 184 272 185C273 187 274 190 275 192C276 195 277 196 278 197C280 197 280 198 280 203C280 210 282 217 292 244C303 274 304 276 306 273C308 272 320 251 323 245C324 242 326 240 327 240C330 240 325 254 314 273C310 280 309 282 309 285C310 288 323 315 328 322C329 324 330 327 331 328C331 329 334 333 336 338C343 349 345 349 347 337C347 331 351 315 355 302C356 299 358 292 359 288C360 285 363 276 365 270C367 263 371 251 374 242C377 234 380 226 381 224C382 221 384 216 391 197C394 188 397 179 398 177C400 174 400 172 397 167C395 164 397 163 401 165C404 167 404 167 404 170C403 175 399 186 397 192C393 204 384 232 384 234C383 238 385 237 400 224C430 196 432 194 432 197C432 198 420 210 406 224C379 251 378 251 375 264C367 295 360 340 360 362C360 374 369 421 372 423C373 423 378 418 385 412C391 406 398 399 400 398C406 394 406 392 404 384C402 374 403 344 405 343C407 343 407 345 407 354C408 368 411 383 413 385C414 386 416 385 425 379C428 377 435 372 441 368C452 362 453 361 461 352C470 340 482 317 488 299L492 286 490 278C487 265 486 257 488 257C489 257 490 258 491 261C492 266 496 275 497 275C498 275 499 272 500 268C505 256 514 241 517 241C519 241 518 243 512 256C509 262 505 272 503 278C501 283 498 288 498 289C497 290 497 292 497 294C497 296 496 298 495 299C494 301 491 308 488 315C485 322 481 333 478 339C470 352 471 354 484 347C496 342 503 340 517 335C524 332 533 329 538 327C543 325 553 321 560 318C582 310 587 307 588 304C588 302 590 301 592 303C593 305 596 304 605 300C614 295 617 294 617 296C617 299 591 314 574 321C563 325 562 326 562 328C562 330 561 331 554 331C547 331 535 335 509 346C503 349 496 351 495 351C492 352 483 357 471 364C462 369 461 372 466 373C471 375 487 379 492 381C495 382 500 383 503 383C509 384 511 385 511 387C511 388 508 388 498 386C495 385 489 384 484 383C479 383 472 381 467 380C452 376 452 376 446 380C434 388 418 403 398 425C383 441 379 452 384 467C387 478 388 479 394 473C405 464 425 455 446 451C451 451 457 449 459 449C462 448 463 448 466 450C468 451 472 452 479 452C484 453 492 454 496 454C499 455 504 456 507 456C510 456 511 456 511 458C511 459 510 459 506 459C504 459 501 460 500 460C498 461 498 461 495 460C491 457 465 457 452 460C427 465 409 479 401 500C394 517 394 516 395 541C395 558 395 566 396 568C397 571 398 575 398 578C398 582 399 587 400 590C401 594 403 602 405 608C408 625 408 625 422 625C436 626 451 628 456 630C458 631 461 632 462 632C464 632 465 633 465 634C465 634 464 635 462 635C452 635 468 649 483 652C486 653 492 655 496 657L503 660 529 660C556 660 571 662 571 665C571 666 568 666 557 666L544 666 543 669C543 673 542 673 538 670C535 668 533 667 522 667C513 666 509 666 506 664C502 663 499 662 493 662C483 662 482 662 482 666C482 668 481 669 480 669C480 669 479 668 479 668C479 665 475 662 471 662C465 662 461 661 461 659C461 658 462 658 466 658C471 658 473 656 471 653C470 651 452 642 445 640C428 636 427 643 444 652C458 658 453 660 437 654C431 651 427 650 419 644C415 641 411 641 409 644C403 651 415 664 438 673C441 675 445 677 447 678C449 680 452 681 455 682C459 683 459 683 458 687C457 694 462 698 466 694C468 692 468 690 467 687C463 683 466 682 472 685C481 690 484 691 490 692C503 694 514 701 512 707C512 708 512 711 512 712C512 717 507 713 504 707C501 700 497 697 488 696C478 694 470 696 465 700C462 703 462 704 462 708L463 713 460 713C458 713 456 713 455 713C453 715 454 719 456 720C458 722 459 724 457 724C455 724 449 720 449 718C448 717 449 714 450 712C453 706 453 694 449 689C446 684 443 683 433 683L424 684 424 688C423 694 422 696 418 699C412 703 411 701 416 695C421 689 420 686 410 677C408 674 405 671 404 669C401 663 399 662 391 662C384 662 379 664 376 669C375 671 375 672 377 676C379 680 379 681 378 685C376 694 376 700 377 702C378 704 378 704 376 706C373 709 373 709 377 714C382 721 381 727 374 732C369 736 367 734 372 728C376 723 376 721 370 713C368 711 366 707 365 705C365 702 364 699 363 697C362 694 362 694 364 689L366 685 364 683C361 679 350 680 343 683C335 688 332 692 330 701C329 709 329 711 334 714C338 716 338 718 333 718C331 719 328 719 327 720C325 720 325 720 325 717C326 710 325 710 312 710C300 710 296 711 296 717C296 720 300 727 303 728C308 729 307 745 302 745C301 745 301 744 301 740C301 733 299 730 295 730C293 730 292 729 291 727C290 723 287 722 279 725C272 727 270 730 270 735C271 738 271 740 268 743C264 750 260 752 260 748ZM339 681C342 680 346 678 348 677C359 673 362 671 365 668C370 659 365 649 354 649C345 649 341 651 332 660C327 665 321 669 320 670C319 671 318 672 318 673C318 675 323 680 325 680C326 680 327 681 329 681C331 683 333 683 339 681ZM294 674C303 673 307 671 307 665C307 660 300 660 286 664C278 666 275 669 275 671C275 675 277 676 294 674Z"/><path d="M234 652C234 649 233 647 230 647C227 647 228 644 231 643C233 643 248 639 251 638C255 637 252 642 248 644C242 646 240 649 238 653C236 657 234 657 234 652Z"/><path d="M178 676C178 675 180 674 183 674C186 673 190 673 193 672C196 672 197 672 197 673C197 674 195 675 190 676C181 677 178 677 178 676Z"/><path d="M552 686C546 679 544 674 547 674C549 674 558 686 558 688C558 690 555 689 552 686Z"/><path d="M206 723C204 717 202 715 198 715C195 715 196 712 199 711C200 711 205 710 209 709C218 706 218 706 218 710C217 714 220 715 224 712C227 709 227 707 224 706C221 706 222 704 225 702C227 701 230 699 231 696C235 691 237 691 237 696C236 698 235 700 234 701C233 702 231 706 230 709C226 715 221 719 215 719C211 719 210 721 211 726C212 732 208 730 206 723Z"/><path d="M410 728C409 723 403 713 399 711C397 711 398 708 400 708C401 708 403 707 405 706C409 702 410 702 410 707C409 711 410 713 412 718C415 724 416 726 414 731C412 736 410 735 410 728Z"/><path d="M184 715C182 713 183 712 188 712C192 712 193 712 193 713C193 715 185 717 184 715Z"/><path d="M456 745C456 741 458 737 463 733C466 730 465 728 462 727C459 725 459 723 463 723C465 723 466 722 467 722C467 719 469 720 472 722C473 723 475 724 477 724C481 724 485 726 485 728C485 729 484 729 483 729C478 727 474 727 473 728C471 729 461 741 460 745C458 749 456 749 456 745Z"/><path d="M208 748C208 742 211 733 213 733C215 733 216 737 215 740C214 742 213 746 212 748C210 755 208 755 208 748Z"/><path d="M359 739C355 739 354 738 356 735C356 734 358 734 362 735C366 735 367 736 367 738C367 739 366 740 365 740C364 740 362 739 359 739Z"/><path d="M497 743C492 736 493 733 499 736C500 737 503 738 505 739C509 739 511 742 508 742C507 742 505 743 504 744C502 748 501 748 497 743Z"/><path d="M405 754C404 753 401 753 399 753C394 754 394 752 399 748C402 746 404 744 405 743C407 739 409 741 409 746C409 748 409 752 409 753C410 755 409 756 405 754Z"/><path d="M303 789C302 787 300 782 299 778C295 770 294 768 296 768C298 768 306 784 306 788C306 793 304 794 303 789Z"/></g><g class="canopy" style="fill:var(--lf)"><path data-o="0.19" d="M385 376C377 370 373 359 376 353C380 346 393 358 394 369C396 379 392 381 385 376Z"/><path data-o="0.21" d="M249 419C244 413 246 405 251 406C254 407 258 414 258 418C258 424 252 425 249 419Z"/><path data-o="0.28" d="M463 430C460 425 462 414 466 409C472 404 475 419 471 428C468 434 465 434 463 430Z"/><path data-o="0.22" d="M248 481C244 476 244 471 247 466C250 460 253 460 256 464C260 469 260 480 256 483C253 487 251 487 248 481Z"/><path data-o="0.28" d="M384 343C377 337 374 328 376 322C379 313 395 328 395 340C395 348 391 350 384 343Z"/><path data-o="0.26" d="M416 358C415 354 426 345 434 344C447 342 448 350 436 357C430 360 417 360 416 358Z"/><path data-o="0.23" d="M257 365C252 364 252 363 252 361C252 353 279 352 281 359C281 361 280 362 275 364C268 367 265 368 257 365Z"/><path data-o="0.29" d="M231 428C227 426 224 421 224 416C224 410 229 410 236 417C245 424 241 434 231 428Z"/><path data-o="0.25" d="M417 340C414 338 415 335 420 330C426 324 429 323 436 323C446 323 439 336 427 339C421 341 419 341 417 340Z"/><path data-o="0.30" d="M484 425C482 424 483 411 485 408C492 397 496 397 496 408C496 417 487 429 484 425Z"/><path data-o="0.26" d="M477 485C475 482 476 480 480 476C485 470 489 471 488 479C486 485 478 490 477 485Z"/><path data-o="0.28" d="M282 334C276 328 275 319 278 312C281 305 285 305 289 311C293 317 293 326 289 332C285 336 284 337 282 334Z"/><path data-o="0.32" d="M212 436C211 435 209 434 208 434C206 434 201 427 201 424C202 420 204 419 209 421C215 424 218 428 218 433C217 438 216 439 212 436Z"/><path data-o="0.37" d="M219 496C217 489 218 482 223 477C227 472 229 473 229 481C229 488 228 490 224 494C221 497 219 498 219 496Z"/><path data-o="0.29" d="M391 316C386 311 384 307 384 301C384 291 389 289 395 297C400 303 402 309 400 315C398 321 396 321 391 316Z"/><path data-o="0.30" d="M236 352C231 350 225 346 225 344C226 341 233 339 241 339C250 339 258 343 258 347C258 351 244 354 236 352Z"/><path data-o="0.36" d="M202 408C200 404 201 402 203 398C208 392 211 393 211 401C211 409 204 415 202 408Z"/><path data-o="0.40" d="M419 317C419 310 429 304 436 305C443 307 437 317 428 319C421 321 419 320 419 317Z"/><path data-o="0.36" d="M499 495C496 492 496 489 497 486C501 479 506 482 506 491C506 498 503 500 499 495Z"/><path data-o="0.35" d="M510 432C507 432 508 428 511 426C518 424 529 425 529 428C528 432 517 434 510 432Z"/><path data-o="0.42" d="M325 298C321 291 329 275 336 277C338 278 340 286 338 290C335 298 327 302 325 298Z"/><path data-o="0.32" d="M188 441C184 440 176 432 175 429C173 425 175 422 179 423C189 425 194 430 194 437C194 442 193 443 188 441Z"/><path data-o="0.42" d="M182 408C179 403 180 396 185 390C188 387 190 387 191 391C195 398 194 404 189 410C186 413 184 413 182 408Z"/><path data-o="0.35" d="M528 392C527 392 525 391 522 391C517 391 512 389 512 387C512 386 513 386 518 386C526 387 534 390 534 392C534 393 532 393 528 392Z"/><path data-o="0.34" d="M251 318C247 313 246 305 248 299C251 293 252 293 257 298C262 302 263 307 263 313C261 324 257 326 251 318Z"/><path data-o="0.33" d="M424 302C418 298 429 286 438 287C444 288 443 294 435 300C431 303 427 304 424 302Z"/><path data-o="0.36" d="M189 499C189 492 194 486 200 484C208 481 205 492 195 499C190 502 189 502 189 499Z"/><path data-o="0.42" d="M399 290C395 285 394 285 394 280C394 273 396 272 401 275C406 278 408 281 409 286C410 295 406 296 399 290Z"/><path data-o="0.34" d="M192 379C183 377 180 374 189 375C196 376 198 377 199 378C199 380 197 380 192 379Z"/><path data-o="0.40" d="M525 446C525 443 528 441 534 439C541 438 541 438 541 440C541 442 536 446 531 447C525 448 525 448 525 446Z"/><path data-o="0.41" d="M541 423C532 420 523 405 528 401C531 399 540 402 544 406C547 410 550 418 550 421C549 424 546 425 541 423Z"/><path data-o="0.38" d="M212 334C201 330 198 322 206 320C217 317 233 323 233 330C233 333 220 336 212 334Z"/><path data-o="0.41" d="M521 507C518 504 517 495 519 494C523 493 530 501 529 506C528 510 525 510 521 507Z"/><path data-o="0.35" d="M517 378C515 377 516 370 518 367C522 361 535 356 541 358C547 359 541 372 533 376C528 379 518 380 517 378Z"/><path data-o="0.36" d="M164 471C164 471 163 470 163 469C163 467 164 467 170 467C175 467 176 467 176 469C176 472 169 473 164 471Z"/><path data-o="0.38" d="M261 286C259 280 269 268 276 268C279 268 279 268 279 272C279 277 276 281 271 285C266 288 262 289 261 286Z"/><path data-o="0.44" d="M543 480C540 478 537 474 537 472C537 469 546 472 550 476C555 482 550 484 543 480Z"/><path data-o="0.41" d="M156 410C153 404 157 394 163 389C171 382 175 386 172 399C170 407 158 416 156 410Z"/><path data-o="0.40" d="M168 499C168 497 176 489 178 489C182 489 179 495 174 499C170 502 168 502 168 499Z"/><path data-o="0.43" d="M159 443C154 440 149 433 149 429C149 424 162 428 164 433C169 443 167 447 159 443Z"/><path data-o="0.42" d="M160 378C160 377 161 376 163 375C164 375 166 374 166 372C167 370 169 369 174 371C178 372 176 374 169 376C161 379 160 380 160 378Z"/><path data-o="0.40" d="M547 449C547 446 554 440 558 440C561 440 560 445 556 448C552 450 547 451 547 449Z"/><path data-o="0.46" d="M228 301C223 296 223 291 226 285C229 280 231 280 235 285C239 291 240 295 237 301C235 307 232 308 228 301Z"/><path data-o="0.45" d="M418 284C416 282 416 270 419 265C421 259 428 252 434 250C441 248 442 249 442 258C442 270 437 278 426 284C420 286 420 286 418 284Z"/><path data-o="0.41" d="M165 357C159 355 160 352 165 350C173 348 181 349 182 353C183 357 171 360 165 357Z"/><path data-o="0.45" d="M471 288C462 278 467 271 477 280C482 286 483 291 478 291C475 291 474 290 471 288Z"/><path data-o="0.45" d="M549 515C546 513 541 507 541 505C541 503 547 504 550 506C554 508 556 512 556 515C556 517 555 517 549 515Z"/><path data-o="0.50" d="M333 255C330 253 334 244 341 239C347 234 357 232 359 236C360 239 352 250 346 253C343 255 334 257 333 255Z"/><path data-o="0.48" d="M569 424C559 418 554 403 562 403C569 403 578 411 580 419C582 428 579 429 569 424Z"/><path data-o="0.43" d="M188 312C174 305 175 297 190 299C198 300 206 305 206 310C206 314 196 315 188 312Z"/><path data-o="0.52" d="M554 386C551 382 553 373 558 369C562 367 571 364 574 365C578 366 578 374 574 379C571 384 557 389 554 386Z"/><path data-o="0.42" d="M568 483C564 481 560 477 560 474C560 471 563 471 569 475C578 481 578 488 568 483Z"/><path data-o="0.45" d="M140 494C140 492 147 488 151 488C155 488 155 491 152 493C148 495 140 495 140 494Z"/><path data-o="0.50" d="M570 450C570 444 580 437 582 441C582 444 579 448 576 451C571 454 570 454 570 450Z"/><path data-o="0.43" d="M227 273C222 271 222 268 228 264C235 258 241 257 250 257C258 258 260 259 260 262C260 264 256 268 248 271C242 274 233 275 227 273Z"/><path data-o="0.47" d="M123 411C124 401 133 392 142 391C145 391 146 391 146 395C147 405 135 417 125 417C123 417 123 417 123 411Z"/><path data-o="0.42" d="M472 270C464 266 456 256 457 252C459 249 469 252 475 257C485 267 483 276 472 270Z"/><path data-o="0.50" d="M531 311C523 309 518 303 524 301C529 299 543 304 543 308C543 311 538 313 531 311Z"/><path data-o="0.51" d="M130 443C124 441 117 432 117 428C117 424 121 424 128 427C134 429 136 432 136 438C137 444 135 445 130 443Z"/><path data-o="0.49" d="M204 286C200 280 199 276 202 270C204 265 205 264 209 267C214 271 217 281 213 287C211 291 208 291 204 286Z"/><path data-o="0.54" d="M414 241C408 239 408 236 414 231C422 225 441 224 442 230C443 237 424 244 414 241Z"/><path data-o="0.47" d="M113 484C109 482 108 480 111 478C123 472 129 471 136 474C144 477 143 478 136 482C127 486 119 487 113 484Z"/><path data-o="0.52" d="M140 343C133 341 126 335 126 331C127 327 146 325 152 329C161 336 163 340 159 342C157 343 144 344 140 343Z"/><path data-o="0.51" d="M309 235C301 228 298 219 301 213C304 207 318 219 319 229C321 239 316 242 309 235Z"/><path data-o="0.51" d="M598 424C592 421 586 412 587 409C589 404 601 410 603 418C606 424 603 427 598 424Z"/><path data-o="0.50" d="M513 283C511 277 512 272 517 267C520 263 522 263 523 267C526 272 525 279 521 284C518 287 515 287 513 283Z"/><path data-o="0.54" d="M576 514C562 507 559 501 569 501C577 501 585 505 593 511C601 519 590 521 576 514Z"/><path data-o="0.56" d="M591 479C586 476 583 469 587 469C592 469 600 476 600 480C600 482 595 481 591 479Z"/><path data-o="0.51" d="M171 289C163 285 165 281 174 280C181 279 188 282 188 286C188 291 179 293 171 289Z"/><path data-o="0.53" d="M585 386C582 378 588 370 597 367C601 367 603 369 603 374C604 380 601 384 595 387C589 390 586 390 585 386Z"/><path data-o="0.46" d="M106 464C103 462 110 457 117 457C127 457 122 463 111 465C108 465 106 465 106 464Z"/><path data-o="0.53" d="M594 448C594 446 597 443 601 441C608 437 609 443 602 447C598 450 594 451 594 448Z"/><path data-o="0.53" d="M549 305C539 301 536 296 543 294C550 293 563 298 563 303C563 306 555 307 549 305Z"/><path data-o="0.57" d="M584 354C579 352 574 347 574 345C574 340 590 344 595 350C598 355 591 357 584 354Z"/><path data-o="0.55" d="M471 246C467 244 459 235 459 232C459 232 460 231 461 230C466 228 479 238 479 244C478 248 477 249 471 246Z"/><path data-o="0.49" d="M108 374C99 369 112 362 123 366C127 368 127 371 123 373C119 375 112 375 108 374Z"/><path data-o="0.51" d="M263 233C261 230 261 223 263 220C266 214 273 222 271 230C269 237 266 238 263 233Z"/><path data-o="0.54" d="M197 258C189 255 203 243 216 242C234 241 236 248 220 256C213 259 202 260 197 258Z"/><path data-o="0.47" d="M91 411C91 409 94 401 98 398C101 395 111 390 115 390C119 390 119 393 115 399C110 408 93 416 91 411Z"/><path data-o="0.52" d="M343 215C343 209 356 200 365 200C373 200 374 203 368 209C363 215 356 218 349 218C343 218 343 218 343 215Z"/><path data-o="0.50" d="M534 281C533 279 532 276 532 272C532 266 532 266 536 261C541 256 544 256 546 261C549 268 548 276 543 280C539 284 536 284 534 281Z"/><path data-o="0.50" d="M612 471C606 468 607 465 613 465C619 465 624 468 624 470C624 473 617 474 612 471Z"/><path data-o="0.49" d="M78 448C72 444 73 443 82 439C90 436 97 436 103 439C109 442 109 444 102 447C95 451 85 451 78 448Z"/><path data-o="0.58" d="M109 341C106 337 105 332 107 328C108 325 112 326 116 330C119 333 119 334 119 338C118 345 115 346 109 341Z"/><path data-o="0.51" d="M564 293C559 290 558 288 561 286C566 283 580 289 579 293C578 296 570 295 564 293Z"/><path data-o="0.52" d="M440 219C434 217 433 215 439 211C444 207 452 206 459 206C471 208 473 211 465 216C459 220 448 221 440 219Z"/><path data-o="0.54" d="M171 272C165 269 158 263 157 257C155 251 156 250 163 251C176 252 186 262 185 271C184 274 179 275 171 272Z"/><path data-o="0.60" d="M622 417C617 415 614 410 614 407C615 399 634 408 634 417C634 420 629 420 622 417Z"/><path data-o="0.51" d="M110 319C106 317 105 316 105 314C106 311 116 307 123 307C129 308 135 312 136 315C136 321 119 324 110 319Z"/><path data-o="0.55" d="M611 388C610 384 612 377 616 373C620 369 628 367 631 369C635 372 631 384 624 388C620 390 612 391 611 388Z"/><path data-o="0.57" d="M617 451C617 446 626 440 633 440C641 440 638 447 627 451C620 454 617 454 617 451Z"/><path data-o="0.61" d="M242 225C237 219 235 212 237 206C241 197 244 195 248 200C254 206 256 215 252 223C249 229 247 229 242 225Z"/><path data-o="0.60" d="M617 359C610 357 603 351 604 349C606 345 620 349 625 355C629 359 625 361 617 359Z"/><path data-o="0.61" d="M315 205C309 199 308 190 311 182C313 177 318 179 324 188C327 193 324 207 320 208C319 208 317 207 315 205Z"/><path data-o="0.54" d="M141 282C138 279 139 272 141 267C145 261 146 261 149 265C155 272 147 290 141 282Z"/><path data-o="0.56" d="M82 367C72 365 71 362 79 357C88 352 106 352 106 358C106 363 89 369 82 367Z"/><path data-o="0.56" d="M67 399C67 398 70 394 76 390C82 386 94 386 94 389C94 392 88 398 82 400C76 402 68 401 67 399Z"/><path data-o="0.62" d="M179 240C175 238 179 233 188 229C195 226 203 227 204 231C205 237 186 244 179 240Z"/><path data-o="0.63" d="M554 270C551 267 552 259 555 255C561 249 565 252 565 261C565 269 558 275 554 270Z"/><path data-o="0.54" d="M574 282C569 278 575 274 582 276C587 277 587 281 584 282C580 283 576 283 574 282Z"/><path data-o="0.54" d="M498 228C495 226 496 223 501 219C509 213 522 216 515 223C512 227 501 230 498 228Z"/><path data-o="0.55" d="M413 198C409 193 408 185 410 180C413 174 419 178 421 186C423 194 417 203 413 198Z"/><path data-o="0.55" d="M343 187C343 182 347 176 353 173C361 169 364 172 360 180C358 187 352 191 346 191C343 191 343 191 343 187Z"/><path data-o="0.58" d="M535 245C530 243 530 240 537 238C543 236 543 236 549 238C553 239 554 240 554 242C554 246 542 249 535 245Z"/><path data-o="0.60" d="M90 333C87 330 87 329 87 324C87 319 88 318 90 318C93 318 100 325 100 329C100 337 97 338 90 333Z"/><path data-o="0.56" d="M617 327C613 326 607 322 606 320C604 316 605 316 611 316C623 317 634 327 624 328C621 328 618 327 617 327Z"/><path data-o="0.54" d="M97 301C89 296 94 291 107 291C114 290 122 294 122 298C121 303 103 305 97 301Z"/><path data-o="0.59" d="M649 415C643 414 637 405 638 401C640 398 652 402 656 408C660 414 657 417 649 415Z"/><path data-o="0.59" d="M460 198C449 195 448 192 456 188C464 184 485 187 486 193C486 197 467 201 460 198Z"/><path data-o="0.62" d="M52 391C50 389 51 387 57 384C66 379 74 381 70 386C68 390 55 393 52 391Z"/><path data-o="0.66" d="M642 383C638 381 639 373 643 369C647 366 653 364 656 366C658 368 657 375 654 379C651 383 645 385 642 383Z"/><path data-o="0.63" d="M130 264C128 259 129 253 131 249C133 244 139 239 141 239C144 240 145 247 144 252C142 261 131 270 130 264Z"/><path data-o="0.62" d="M214 206C211 199 211 193 214 187C218 180 220 180 224 184C229 191 230 201 225 207C220 213 218 212 214 206Z"/><path data-o="0.63" d="M58 354C56 352 57 349 61 347C71 344 83 348 76 353C75 355 60 355 58 354Z"/><path data-o="0.64" d="M504 208C499 205 507 198 515 198C525 198 528 202 521 207C517 209 507 210 504 208Z"/><path data-o="0.57" d="M240 185C238 184 237 180 240 180C243 178 252 179 254 181C256 182 257 186 254 186C251 188 242 187 240 185Z"/><path data-o="0.67" d="M644 354C636 351 634 349 639 347C648 343 664 349 657 354C656 355 647 355 644 354Z"/><path data-o="0.66" d="M573 268C570 265 571 251 574 246C577 241 584 237 590 236C594 236 595 236 596 244C597 255 592 263 581 268C576 270 575 270 573 268Z"/><path data-o="0.67" d="M545 230C540 228 540 224 544 222C551 220 564 222 564 225C564 230 552 232 545 230Z"/><path data-o="0.66" d="M630 315C626 314 619 309 619 308C619 303 629 303 637 307C646 313 642 318 630 315Z"/><path data-o="0.61" d="M158 224C150 221 156 214 168 212C175 212 183 214 183 217C182 222 166 227 158 224Z"/><path data-o="0.62" d="M607 287C604 282 608 272 613 271C620 268 621 281 615 286C612 288 608 289 607 287Z"/><path data-o="0.58" d="M367 165C362 162 361 159 363 157C368 154 382 159 382 164C382 168 373 168 367 165Z"/><path data-o="0.65" d="M96 283C90 281 83 272 86 268C88 267 100 266 104 268C111 271 116 280 112 283C110 284 101 284 96 283Z"/><path data-o="0.58" d="M340 166C338 162 343 154 348 150C355 146 358 148 356 156C354 163 343 170 340 166Z"/><path data-o="0.59" d="M641 335C639 334 640 328 642 326C646 322 654 320 656 322C657 325 657 326 655 330C652 334 643 338 641 335Z"/><path data-o="0.60" d="M306 166C307 156 314 148 322 147C328 147 329 148 327 155C325 162 316 170 309 170C306 170 306 170 306 166Z"/><path data-o="0.60" d="M670 406C668 406 666 405 663 403C652 397 664 392 676 398C682 401 684 404 681 406C679 407 673 407 670 406Z"/><path data-o="0.63" d="M414 169C408 168 416 157 425 154C432 151 440 152 440 156C440 163 423 172 414 169Z"/><path data-o="0.60" d="M532 207C529 204 530 196 532 192C536 187 538 187 541 193C543 197 543 198 542 201C540 208 535 211 532 207Z"/><path data-o="0.59" d="M119 244C117 241 119 231 122 227C128 217 133 217 134 225C136 234 123 250 119 244Z"/><path data-o="0.61" d="M26 383C20 382 14 379 14 376C14 372 33 364 43 364C50 364 62 369 62 371C62 378 39 386 26 383Z"/><path data-o="0.61" d="M558 216C557 216 555 216 552 215C546 213 547 210 554 207C565 203 577 209 568 214C564 216 559 217 558 216Z"/><path data-o="0.64" d="M667 375C663 369 666 360 671 357C676 354 680 359 679 367C678 376 670 381 667 375Z"/><path data-o="0.60" d="M507 189C503 184 509 179 519 179C526 179 528 180 528 182C528 187 511 193 507 189Z"/><path data-o="0.70" d="M474 176C468 174 467 173 470 170C474 166 479 164 486 164C500 165 504 170 494 175C489 178 481 179 474 176Z"/><path data-o="0.67" d="M194 193C189 186 190 179 197 171C200 167 202 167 204 172C208 179 206 188 201 194C198 197 197 197 194 193Z"/><path data-o="0.62" d="M68 316C58 310 54 303 54 290C54 278 57 276 67 282C77 289 79 293 80 303C81 319 77 322 68 316Z"/><path data-o="0.63" d="M231 172C221 169 220 164 230 163C237 163 243 165 243 169C243 172 237 174 231 172Z"/><path data-o="0.64" d="M637 300C631 297 631 296 635 293C641 289 656 292 656 296C656 301 645 303 637 300Z"/><path data-o="0.65" d="M139 207C133 204 142 197 153 196C160 196 166 198 166 201C166 206 146 210 139 207Z"/><path data-o="0.63" d="M90 258C85 257 79 251 79 249C79 245 88 243 96 245C104 247 110 256 105 259C102 260 94 260 90 258Z"/><path data-o="0.72" d="M332 149C330 148 331 140 332 137C335 133 340 129 342 129C346 130 345 142 340 147C338 150 333 151 332 149Z"/><path data-o="0.74" d="M627 270C624 265 629 255 635 255C641 255 641 265 635 270C631 274 630 274 627 270Z"/><path data-o="0.67" d="M683 393C679 390 679 387 683 386C690 385 700 389 699 393C698 396 687 396 683 393Z"/><path data-o="0.68" d="M449 159C446 155 444 152 444 148C444 139 449 137 454 143C459 151 454 166 449 159Z"/><path data-o="0.63" d="M610 247C608 243 607 238 608 235C610 227 616 229 618 239C620 248 614 254 610 247Z"/><path data-o="0.63" d="M356 139C353 138 352 137 352 135C352 132 352 132 356 132C363 132 369 137 365 140C363 141 360 141 356 139Z"/><path data-o="0.66" d="M583 228C581 225 582 217 583 214C587 207 597 204 599 210C600 213 600 220 597 224C594 229 584 232 583 228Z"/><path data-o="0.66" d="M282 152C275 147 271 138 273 132C275 128 278 128 284 133C292 138 295 148 292 154C290 157 288 156 282 152Z"/><path data-o="0.72" d="M25 341C16 338 9 331 11 328C14 323 39 320 48 325C54 327 59 333 59 336C59 342 37 345 25 341Z"/><path data-o="0.65" d="M547 191C542 181 551 169 556 178C559 183 558 187 555 192C551 197 549 197 547 191Z"/><path data-o="0.64" d="M650 286C641 285 646 276 656 276C666 276 670 281 662 285C657 287 655 287 650 286Z"/><path data-o="0.75" d="M10 363C-2 361 19 347 31 350C40 351 40 354 31 359C24 363 16 365 10 363Z"/><path data-o="0.70" d="M61 265C58 263 57 259 60 258C64 256 72 257 75 260C82 265 80 268 70 268C66 268 64 267 61 265Z"/><path data-o="0.66" d="M676 341C668 340 667 339 667 335C667 325 674 320 686 320C700 320 702 322 700 330C697 339 686 344 676 341Z"/><path data-o="0.70" d="M688 377C683 373 685 365 692 362C702 357 709 359 708 367C707 372 705 374 700 377C695 379 690 380 688 377Z"/><path data-o="0.64" d="M114 219C110 215 116 198 122 198C127 198 127 205 123 214C119 220 117 221 114 219Z"/><path data-o="0.70" d="M175 181C170 175 170 168 175 160C179 154 182 153 185 159C189 166 187 176 182 182C179 185 178 185 175 181Z"/><path data-o="0.76" d="M420 141C420 134 426 128 435 125C445 123 447 126 443 134C438 141 433 144 425 144C420 144 420 144 420 141Z"/><path data-o="0.75" d="M212 155C208 154 206 149 208 148C211 146 219 147 223 149C232 154 223 160 212 155Z"/><path data-o="0.73" d="M488 155C479 153 478 149 486 146C491 144 498 143 504 146C512 148 510 153 500 156C495 157 495 157 488 155Z"/><path data-o="0.68" d="M389 134C383 129 381 125 381 118C381 110 384 109 392 115C398 120 400 123 401 130C402 140 397 142 389 134Z"/><path data-o="0.69" d="M514 174C513 173 511 173 510 173C505 171 508 161 516 155C522 150 536 147 542 150C548 153 540 166 530 171C525 173 516 174 514 174Z"/><path data-o="0.67" d="M84 234C73 227 76 221 89 223C95 223 102 229 102 232C102 236 89 237 84 234Z"/><path data-o="0.74" d="M309 138C308 136 311 126 314 122C320 115 330 109 335 110C338 112 333 126 327 131C321 137 311 141 309 138Z"/><path data-o="0.72" d="M625 248C623 245 624 237 626 233C630 227 638 224 640 228C644 234 641 243 634 247C629 250 626 251 625 248Z"/><path data-o="0.75" d="M350 125C344 123 343 121 343 118C343 115 344 115 348 115C354 115 361 121 360 126C359 127 353 127 350 125Z"/><path data-o="0.70" d="M242 142C239 138 240 134 242 130C245 126 248 126 250 131C253 139 246 150 242 142Z"/><path data-o="0.68" d="M133 188C126 185 124 180 128 178C136 174 153 179 152 186C151 190 139 191 133 188Z"/><path data-o="0.76" d="M564 198C563 198 561 197 561 196C561 194 565 185 568 182C576 175 597 174 598 181C598 185 593 192 587 196C582 199 570 200 564 198Z"/><path data-o="0.79" d="M659 270C657 269 657 267 658 263C662 256 677 256 674 264C673 269 663 273 659 270Z"/><path data-o="0.77" d="M459 139C455 134 454 129 454 122C455 111 459 108 464 114C471 123 472 132 468 138C465 143 463 143 459 139Z"/><path data-o="0.77" d="M25 311C16 308 11 305 7 299C1 288 3 285 17 286C29 287 36 291 40 299C43 304 44 310 42 311C40 313 32 313 25 311Z"/><path data-o="0.77" d="M285 123C280 118 278 111 279 108C282 104 294 111 297 118C300 128 293 131 285 123Z"/><path data-o="0.76" d="M62 249C53 246 48 241 48 236C48 228 68 236 70 244C72 249 68 251 62 249Z"/><path data-o="0.71" d="M616 222C611 219 616 209 624 205C632 201 648 202 648 207C648 211 643 218 639 220C634 223 621 224 616 222Z"/><path data-o="0.75" d="M87 207C81 201 82 194 88 196C96 198 100 209 93 210C91 210 89 209 87 207Z"/><path data-o="0.73" d="M160 160C158 157 158 149 159 145C164 136 171 138 171 150C171 159 164 166 160 160Z"/><path data-o="0.69" d="M230 128C227 122 233 111 237 115C239 118 239 121 237 126C235 130 231 132 230 128Z"/><path data-o="0.69" d="M193 140C187 139 183 134 183 132C184 126 200 125 207 131C215 136 215 138 204 141C196 142 198 142 193 140Z"/><path data-o="0.73" d="M31 278C21 276 11 263 16 258C19 255 33 259 38 263C39 265 41 267 42 269C45 277 41 280 31 278Z"/><path data-o="0.73" d="M500 135C493 134 492 129 499 125C505 122 521 123 521 127C521 132 510 137 500 135Z"/><path data-o="0.78" d="M422 117C419 115 424 105 430 101C435 99 446 98 447 100C448 103 444 110 441 113C436 116 425 119 422 117Z"/><path data-o="0.81" d="M306 110C305 103 314 92 322 92C325 92 326 96 324 101C320 110 308 116 306 110Z"/><path data-o="0.75" d="M654 246C653 244 651 239 651 236C651 229 654 223 660 219C668 215 671 218 672 230C672 239 671 243 664 248C658 252 656 252 654 246Z"/><path data-o="0.81" d="M129 166C124 164 121 159 125 157C131 154 144 160 142 165C141 167 133 168 129 166Z"/><path data-o="0.82" d="M349 106C342 104 334 97 334 93C335 90 343 90 348 94C358 100 358 109 349 106Z"/><path data-o="0.82" d="M605 200C600 195 606 181 615 176C627 170 633 173 631 185C629 194 624 198 610 202C608 202 607 202 605 200Z"/><path data-o="0.75" d="M395 108C390 102 388 95 390 88C392 84 394 83 398 86C405 91 408 104 405 109C402 113 400 113 395 108Z"/><path data-o="0.74" d="M531 142C528 135 537 123 545 124C548 125 549 133 546 138C542 144 533 147 531 142Z"/><path data-o="0.74" d="M26 249C20 245 21 241 30 240C35 240 41 242 41 245C41 248 31 251 26 249Z"/><path data-o="0.74" d="M562 164C561 162 559 159 558 155C553 143 555 131 563 123C567 120 569 121 573 128C580 142 579 153 571 162C566 167 565 167 562 164Z"/><path data-o="0.75" d="M42 224C38 222 32 215 32 213C32 209 45 207 53 210C62 212 69 221 66 225C64 227 46 226 42 224Z"/><path data-o="0.80" d="M218 115C214 110 216 101 220 101C222 101 226 107 226 109C226 115 220 119 218 115Z"/><path data-o="0.83" d="M473 114C467 103 474 84 481 92C486 97 487 107 483 114C480 120 476 120 473 114Z"/><path data-o="0.83" d="M102 187C92 176 92 163 102 147C106 142 108 142 112 146C119 156 119 170 110 183C106 189 104 190 102 187Z"/><path data-o="0.79" d="M367 100C365 97 367 86 370 81C374 74 383 66 386 68C387 70 388 77 387 81C386 92 371 106 367 100Z"/><path data-o="0.82" d="M586 166C585 164 585 163 586 158C587 147 594 141 604 139C613 138 614 139 614 146C614 156 607 164 596 167C590 168 589 168 586 166Z"/><path data-o="0.83" d="M506 116C500 114 503 110 512 105C515 103 517 103 521 104C531 106 533 109 527 114C523 117 513 118 506 116Z"/><path data-o="0.75" d="M149 140C146 136 151 120 157 118C162 115 164 125 160 132C155 140 152 142 149 140Z"/><path data-o="0.82" d="M636 194C633 192 634 188 639 183C643 180 643 180 649 180L656 180 656 184C657 193 643 200 636 194Z"/><path data-o="0.85" d="M62 203C52 200 46 184 51 176C53 175 53 175 59 176C69 180 73 185 73 196C73 204 71 205 62 203Z"/><path data-o="0.84" d="M180 118C174 116 169 113 169 110C169 107 176 104 182 104C189 104 200 111 199 114C198 117 186 119 180 118Z"/><path data-o="0.84" d="M299 92C297 88 299 78 302 73C306 66 317 59 318 64C320 68 319 76 316 81C311 92 300 99 299 92Z"/><path data-o="0.82" d="M264 100C261 94 264 77 270 68C274 62 284 55 287 55C291 56 293 70 289 79C283 93 267 106 264 100Z"/><path data-o="0.78" d="M342 81C336 78 331 70 331 64C332 59 334 59 341 62C347 66 351 69 352 75C355 83 351 85 342 81Z"/><path data-o="0.86" d="M619 165C617 163 617 163 618 158C619 153 625 149 630 149L634 148 635 153C635 160 631 165 624 166C622 167 621 167 619 165Z"/><path data-o="0.80" d="M76 172C71 166 70 161 72 153C74 147 76 145 81 148C88 151 90 161 86 171C84 176 81 176 76 172Z"/><path data-o="0.86" d="M232 102C219 94 213 78 218 66C220 59 226 60 234 69C242 77 244 82 244 93C243 106 241 108 232 102Z"/><path data-o="0.89" d="M400 76C393 72 390 63 393 59C395 56 398 57 403 62C406 66 406 66 406 72C407 80 405 80 400 76Z"/><path data-o="0.82" d="M507 98C505 97 506 93 510 89C513 86 515 86 520 85C529 85 531 85 531 89C530 95 524 98 516 99C512 99 508 99 507 98Z"/><path data-o="0.83" d="M132 135C125 128 124 123 124 113C125 104 128 94 132 92C135 90 141 97 145 104C148 110 148 125 146 128C145 129 143 132 142 134C140 140 137 140 132 135Z"/><path data-o="0.89" d="M542 117C537 112 534 99 536 93C538 87 543 82 546 82C550 82 555 92 555 101C555 113 547 123 542 117Z"/><path data-o="0.87" d="M424 94C422 94 423 88 425 85C429 79 437 76 444 76L451 76 451 68C451 59 454 51 459 46C463 41 465 41 468 47C475 60 475 74 467 84C462 91 459 90 455 82C453 77 452 77 449 81C447 85 443 89 439 92C435 94 427 95 424 94Z"/><path data-o="0.80" d="M584 131C580 123 588 111 596 112C600 113 601 119 599 124C596 131 587 136 584 131Z"/><path data-o="0.80" d="M108 139C100 135 94 125 97 121C99 117 111 120 115 127C122 137 118 143 108 139Z"/><path data-o="0.80" d="M488 86C483 78 485 66 491 67C493 68 498 77 498 80C498 83 494 90 492 90C492 90 490 88 488 86Z"/><path data-o="0.89" d="M420 74C417 72 421 62 426 58C429 54 437 52 439 54C443 57 440 67 433 71C429 74 421 76 420 74Z"/><path data-o="0.89" d="M155 108C152 102 156 86 161 85C163 85 166 91 166 96C166 106 158 114 155 108Z"/><path data-o="0.82" d="M569 111C563 103 564 91 570 91C576 91 579 102 575 109C573 112 571 113 569 111Z"/><path data-o="0.91" d="M173 87C166 85 161 78 162 72C163 70 170 70 174 73C177 75 181 82 181 85C180 88 177 89 173 87Z"/><path data-o="0.93" d="M193 89C183 79 180 65 186 54C189 47 191 47 196 52C206 61 210 76 204 88C201 94 199 94 193 89Z"/><path data-o="0.90" d="M357 64C355 60 352 48 352 44C352 35 363 17 369 17C375 17 379 44 373 54C367 64 360 68 357 64Z"/><path data-o="0.86" d="M522 79C516 75 526 62 534 63C536 64 536 65 536 68C536 75 527 82 522 79Z"/><path data-o="0.89" d="M319 47C319 42 323 36 330 33C336 30 338 31 338 35C338 42 329 51 322 51C319 51 319 51 319 47Z"/><path data-o="0.85" d="M267 54C264 49 264 45 265 39C269 30 273 29 276 36C279 42 278 45 276 52C273 58 270 59 267 54Z"/><path data-o="0.84" d="M503 73C501 68 500 58 502 53C504 48 510 42 513 42C517 43 520 63 516 69C510 78 506 80 503 73Z"/><path data-o="0.95" d="M245 65C237 58 235 51 235 41C236 32 239 23 242 22C245 22 250 27 255 35C259 41 259 42 259 50C259 59 259 60 256 65C253 71 251 71 245 65Z"/><path data-o="0.92" d="M406 55C395 43 392 29 398 17C402 10 404 10 410 18C421 31 423 44 418 55C414 63 412 63 406 55Z"/><path data-o="0.91" d="M297 47C296 47 296 44 296 40C296 31 299 25 305 19C314 12 317 14 316 26C314 38 302 52 297 47Z"/><path data-o="0.96" d="M427 43C424 34 432 21 441 21C446 21 446 34 440 40C434 46 429 48 427 43Z"/><path data-o="0.90" d="M481 52C475 45 473 40 475 34C476 27 479 28 485 34C491 40 493 47 491 53C490 58 488 58 481 52Z"/><path data-o="0.96" d="M219 51C211 46 209 34 216 34C221 34 227 40 227 46C227 53 225 54 219 51Z"/><path data-o="0.96" d="M284 34C281 29 281 24 284 24C287 24 291 29 291 33C290 38 288 38 284 34Z"/><path data-o="0.90" d="M381 23C377 17 377 13 380 6C381 2 385 4 387 8C393 18 388 32 381 23Z"/><path data-o="0.91" d="M334 21C328 15 327 5 332 5C336 5 343 12 344 16C345 25 341 28 334 21Z"/></g></symbol>
 </svg>
+
+<div class="grove" aria-hidden="true"><svg viewBox="0 0 711 795" id="grove"></svg></div>
 
 <header class="nav" id="nav">
   <div class="wrap">
     <a class="brand" href="#topo" aria-label="Espaço Humanae, início">
-      <img src="/assets/logo-arvore.webp" alt="" width="46" height="46">
-      <span><b>Espaço Humanae</b><small>Clínica integrativa · BH</small></span>
+      <svg aria-hidden="true"><use href="#treeSym"/></svg>
+      <span><b>Espaço Humanae</b><small>Clínica integrativa em BH</small></span>
     </a>
     <nav class="links" aria-label="Seções">
       <a href="#especialidades">Especialidades</a><a href="#metodo">Como funciona</a><a href="#quem-somos">Quem somos</a><a href="#onde">Onde estamos</a>
@@ -267,51 +272,54 @@ footer a:hover{color:#fff}
   <section class="hero">
     <div class="wrap hero-grid">
       <div>
-        <span class="pill load"><i></i>Clínica de saúde e movimento integrado · Dom Bosco, BH</span>
-        <h1><span class="w" style="--d:.1s">Espaço</span> <span class="w" style="--d:.17s">humanizado,</span> <span class="w" style="--d:.24s"><em class="acc">especializado</em></span> <span class="w" style="--d:.31s"><em class="acc">em você.</em></span></h1>
-        <p class="lead load" style="--d:.45s">Fisioterapia, treino, nutrição e psicologia trabalhando juntos, no mesmo lugar e com um só plano. Para você sair da dor, recuperar a energia e voltar a se movimentar bem.</p>
-        <div class="ctas load" style="--d:.55s">
-          <a class="btn btn-main wa" href="#" target="_blank" rel="noopener" data-msg="Olá! Vim pelo site e quero agendar uma avaliação no Espaço Humanae."><svg><use href="#wa"/></svg>Agendar avaliação<span class="arr">→</span></a>
+        <p class="where" style="--d:.05s"><svg><use href="#pin"/></svg>Clínica integrativa no Dom Bosco, Belo Horizonte</p>
+        <h1><span class="l" style="--d:.12s">Espaço humanizado,</span> <span class="l" style="--d:.22s">especializado em você.</span></h1>
+        <p class="lead" style="--d:.38s">Fisioterapia, treino, nutrição e psicologia trabalhando juntos, no mesmo lugar e com um só plano. Para você sair da dor, recuperar a energia e voltar a se movimentar bem.</p>
+        <div class="ctas" style="--d:.48s">
+          <a class="btn btn-main wa" href="#" target="_blank" rel="noopener" data-msg="Olá! Vim pelo site e quero agendar uma avaliação no Espaço Humanae."><svg><use href="#wa"/></svg>Agendar avaliação</a>
           <a class="btn btn-line" href="#especialidades">Ver especialidades</a>
         </div>
-        <div class="pains load" style="--d:.65s" aria-label="Para quem é">
-          <span>Dor</span><span>Cansaço</span><span>Ganho de peso</span><span>Performance</span>
+        <div class="for" style="--d:.58s">
+          <p>Para quem convive com</p>
+          <span>dor</span><span>cansaço</span><span>ganho de peso</span><span>busca por performance</span>
         </div>
       </div>
-      <div class="collage">
-        <figure class="a"><img src="/assets/treino-forca.webp" alt="Treino de força acompanhado no estúdio do Espaço Humanae" width="501" height="889"></figure>
-        <figure class="b"><img src="/assets/igor-paciente.webp" alt="Igor Vieira com paciente no Espaço Humanae" width="501" height="889" style="object-position:50% 35%"></figure>
-        <figure class="c"><img src="/assets/treino-mobilidade.webp" alt="Paciente treinando mobilidade com elástico" width="501" height="889"></figure>
-        <div class="seal"><img src="/assets/logo-arvore.webp" alt="" width="44" height="44"><div><b>+2 anos</b><span>cuidando de BH</span></div></div>
+      <div class="stage">
+        <figure class="ph arch main"><img src="/assets/treino-forca.webp" alt="Igor Vieira treinando levantamento com barra no estúdio do Espaço Humanae" width="529" height="940" fetchpriority="high"></figure>
+        <figure class="ph dot"><img src="/assets/igor-paciente.webp" alt="Igor Vieira e paciente sorrindo com medalhas de corrida" width="704" height="939"></figure>
+        <div class="note"><b>2 anos</b>cuidando de BH</div>
       </div>
     </div>
   </section>
 
-  <div class="band" aria-hidden="true"><div class="track" id="band">
-    <span>Fisioterapia</span><span>Quiropraxia</span><span>Personal trainer</span><span>Nutrição</span><span>Psicologia</span><span>Liberação miofascial</span><span>Dry needling</span><span>Protocolos injetáveis</span>
-  </div></div>
-
   <section id="especialidades">
     <div class="wrap">
-      <span class="tag reveal">Especialidades</span>
-      <h2 class="h2 reveal">Tudo o que o seu corpo precisa, <em class="acc">em um só lugar.</em></h2>
-      <p class="lead reveal">Cada área conversa com a outra. O fisioterapeuta sabe o que o seu treino pede, o treino respeita a sua recuperação e a nutrição acompanha os dois.</p>
-      <div class="areas">
-        <article class="area reveal">
-          <span class="k">Prevenção e reabilitação</span>
-          <h3>Sair da dor e se mover melhor</h3>
+      <div class="intro">
+        <h2 class="h2">Tudo o que o seu corpo precisa, em um só lugar.</h2>
+        <p class="lead">Cada área conversa com a outra. O fisioterapeuta sabe o que o seu treino pede, o treino respeita a sua recuperação e a nutrição acompanha os dois.</p>
+      </div>
+
+      <article class="spec">
+        <figure class="ph arch"><img src="/assets/treino-mobilidade.webp" alt="Paciente fazendo exercício de mobilidade com elástico" loading="lazy" width="529" height="939" style="object-position:50% 45%"></figure>
+        <div>
+          <span class="area">Prevenção e reabilitação</span>
+          <h3>Sair da dor e voltar a se mover bem</h3>
           <p class="d">Tratamento para dores, lesões e tensões do dia a dia, com técnicas manuais e recursos modernos.</p>
           <ul class="list">
             <li>Fisioterapia<small>dor, lesão e pós-cirúrgico</small></li>
             <li>Quiropraxia<small>coluna e articulações</small></li>
             <li>Massagem<small>liberação miofascial</small></li>
-            <li>Ventosaterapia</li>
+            <li>Ventosaterapia<small>alívio de tensão</small></li>
             <li>Dry needling<small>agulhamento seco</small></li>
           </ul>
-        </article>
-        <article class="area dark reveal" style="--d:.1s">
-          <span class="k">Saúde e performance</span>
-          <h3>Energia, força e resultado</h3>
+        </div>
+      </article>
+
+      <article class="spec flip">
+        <figure class="ph arch"><img src="/assets/igor-nutricao.webp" alt="Igor Vieira, nutricionista, com adipômetro e uma maçã" loading="lazy" width="529" height="939" style="object-position:50% 30%"></figure>
+        <div>
+          <span class="area">Saúde e performance</span>
+          <h3>Energia, força e resultado que dura</h3>
           <p class="d">Treino e alimentação montados para o seu objetivo, de quem está começando a atletas.</p>
           <ul class="list">
             <li>Personal trainer<small>treino individual</small></li>
@@ -319,32 +327,34 @@ footer a:hover{color:#fff}
             <li>Nutrição<small>plano alimentar</small></li>
             <li>Psicologia<small>saúde mental</small></li>
           </ul>
-        </article>
-        <article class="area inj reveal">
-          <div class="txt">
-            <span class="k">Saúde em cada detalhe</span>
-            <h3>Protocolos injetáveis personalizados</h3>
-            <p class="d">Cuidado de dentro para fora, indicado depois de avaliação e sempre acompanhado pela equipe.</p>
-            <div class="chips"><span>Alívio de dores</span><span>Recuperação muscular</span><span>Suporte imunológico</span><span>Suplementação avançada</span></div>
-          </div>
-          <figure><img src="/assets/soroterapia.webp" alt="Paciente recebendo protocolo injetável na sala de fisioterapia" loading="lazy" width="667" height="889"></figure>
-        </article>
-      </div>
+        </div>
+      </article>
+
+      <article class="spec">
+        <figure class="ph arch"><img src="/assets/lohana-injetavel.webp" alt="Dra. Lohana Coelho aplicando protocolo injetável em paciente" loading="lazy" width="704" height="939" style="object-position:50% 30%"></figure>
+        <div>
+          <span class="area">Saúde em cada detalhe</span>
+          <h3>Protocolos injetáveis personalizados</h3>
+          <p class="d">Cuidado de dentro para fora, indicado depois da avaliação e sempre acompanhado pela equipe.</p>
+          <div class="chips"><span>Alívio de dores</span><span>Recuperação muscular</span><span>Suporte imunológico</span><span>Suplementação avançada</span></div>
+        </div>
+      </article>
     </div>
   </section>
 
-  <section id="metodo" class="method">
+  <section id="metodo">
     <div class="wrap">
-      <span class="tag reveal">Como funciona</span>
-      <h2 class="h2 reveal">Um caminho claro, <em class="acc">do primeiro dia ao resultado.</em></h2>
-      <p class="lead reveal">Nosso protocolo de avaliação foi desenvolvido ao longo de anos de estudo e prática, com metodologia própria baseada em estudos científicos.</p>
-      <div class="steps">
-        <div class="step reveal"><h3>Avaliação</h3><p>Triagem, anamnese e testes para entender a sua dor, sua rotina e o seu objetivo.</p></div>
-        <div class="step reveal" style="--d:.08s"><h3>Plano integrado</h3><p>Fisioterapia, treino e nutrição combinados num plano feito só para você.</p></div>
-        <div class="step reveal" style="--d:.16s"><h3>Acompanhamento</h3><p>Equipe multidisciplinar perto de você, com ajustes ao longo do caminho.</p></div>
-        <div class="step reveal" style="--d:.24s"><h3>Reavaliações</h3><p>Medimos a evolução para saber o que funcionou e qual é o próximo passo.</p></div>
+      <div class="intro">
+        <h2 class="h2">Um caminho claro, do primeiro dia ao resultado.</h2>
+        <p class="lead">Nosso protocolo de avaliação foi desenvolvido ao longo de anos de estudo e prática, com metodologia própria baseada em estudos científicos.</p>
       </div>
-      <div class="offer reveal">
+      <ol class="steps">
+        <li><span class="n">1</span><h3>Avaliação</h3><p>Triagem, anamnese e testes para entender a sua dor, sua rotina e o seu objetivo.</p></li>
+        <li><span class="n">2</span><h3>Plano integrado</h3><p>Fisioterapia, treino e nutrição combinados num plano feito só para você.</p></li>
+        <li><span class="n">3</span><h3>Acompanhamento</h3><p>Equipe multidisciplinar perto de você, com ajustes ao longo do caminho.</p></li>
+        <li><span class="n">4</span><h3>Reavaliações</h3><p>Medimos a evolução para saber o que funcionou e qual é o próximo passo.</p></li>
+      </ol>
+      <div class="offer">
         <div><b>Avaliação Estratégica de Saúde e Movimento</b><span>Atendimento presencial, individual e objetivo para definir o melhor caminho para você.</span></div>
         <a class="btn btn-main wa" href="#" target="_blank" rel="noopener" data-msg="Olá! Quero agendar a Avaliação Estratégica de Saúde e Movimento."><svg><use href="#wa"/></svg>Quero minha avaliação</a>
       </div>
@@ -353,51 +363,48 @@ footer a:hover{color:#fff}
 
   <section id="quem-somos">
     <div class="wrap about">
-      <figure class="reveal">
-        <div class="ph"><img src="/assets/fundadores.webp" alt="Lohana Coelho e Igor Vieira, fundadores do Espaço Humanae" loading="lazy" width="650" height="349"></div>
-        <div class="yrs"><b>2 anos</b><span>de cuidado e<br>atendimento humanizado</span></div>
-      </figure>
+      <div class="ring">
+        <figure class="ph"><img src="/assets/fundadores.webp" alt="Lohana Coelho e Igor Vieira, fundadores do Espaço Humanae" loading="lazy" width="650" height="387"></figure>
+        <div class="yrs"><b>2 anos</b><span>de cuidado</span></div>
+      </div>
       <div>
-        <span class="tag reveal">Quem somos</span>
-        <h2 class="h2 reveal">Nascemos de um sonho: <em class="acc">cuidar de gente.</em></h2>
-        <p class="lead reveal">O Espaço Humanae foi criado para cuidar da sua saúde de forma integrativa, especializada e humana. Mais do que pacientes, quem passa por aqui vira parte da nossa história.</p>
-        <div class="people reveal">
-          <div class="person"><b>Lohana Coelho</b><span>Fisioterapeuta. Quiropraxia, injetáveis e suplementação.</span><a href="https://www.instagram.com/lohanafc/" target="_blank" rel="noopener">@lohanafc</a></div>
-          <div class="person"><b>Igor Vieira</b><span>Nutricionista e personal trainer, professor universitário.</span><a href="https://www.instagram.com/igorvieira_nutripersonal/" target="_blank" rel="noopener">@igorvieira_nutripersonal</a></div>
+        <h2 class="h2">Nascemos de um sonho: cuidar de gente.</h2>
+        <p class="lead">O Espaço Humanae foi criado para cuidar da sua saúde de forma integrativa, especializada e humana. Mais do que pacientes, quem passa por aqui vira parte da nossa história.</p>
+        <div class="people">
+          <div class="person"><b>Lohana Coelho</b><a href="https://www.instagram.com/lohanafc/" target="_blank" rel="noopener">@lohanafc</a><span>Fisioterapeuta. Quiropraxia, injetáveis e suplementação.</span></div>
+          <div class="person"><b>Igor Vieira</b><a href="https://www.instagram.com/igorvieira_nutripersonal/" target="_blank" rel="noopener">@igorvieira_nutripersonal</a><span>Nutricionista e personal trainer, professor universitário.</span></div>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="gallery-sec">
+  <section class="gallery-sec" style="padding-top:0">
     <div class="wrap">
-      <span class="tag reveal">Nosso espaço</span>
-      <h2 class="h2 reveal">Por dentro do <em class="acc">Humanae.</em></h2>
+      <h2 class="h2">Por dentro do Humanae.</h2>
       <div class="gallery">
-        <figure class="reveal"><img src="/assets/studio.webp" alt="Estúdio de treino do Espaço Humanae" loading="lazy" width="501" height="889"></figure>
-        <figure class="reveal" style="--d:.08s"><img src="/assets/recepcao.webp" alt="Recepção do Espaço Humanae" loading="lazy" width="280" height="600"></figure>
-        <figure class="reveal" style="--d:.16s"><img src="/assets/corrida.webp" alt="Paciente em treino de corrida ao ar livre" loading="lazy" width="501" height="748"></figure>
+        <figure class="ph wide"><img src="/assets/studio.webp" alt="Estúdio de treino do Espaço Humanae, com o nome da clínica na parede verde" loading="lazy" width="720" height="560"></figure>
+        <figure class="ph tall"><img src="/assets/soroterapia.webp" alt="Paciente recebendo protocolo injetável na sala de fisioterapia" loading="lazy" width="704" height="939" style="object-position:62% 50%"></figure>
+        <figure class="ph tall"><img src="/assets/corrida.webp" alt="Paciente em treino de corrida ao ar livre" loading="lazy" width="529" height="792"></figure>
       </div>
-      <div class="ig-line reveal"><span>Mais bastidores, dicas e resultados no nosso Instagram.</span><a class="btn btn-line" href="https://www.instagram.com/espacohumanae/" target="_blank" rel="noopener"><svg><use href="#ig"/></svg>@espacohumanae</a></div>
+      <div class="ig-line"><span>Mais bastidores, dicas e resultados no nosso Instagram.</span><a class="btn btn-line" href="https://www.instagram.com/espacohumanae/" target="_blank" rel="noopener"><svg><use href="#ig"/></svg>@espacohumanae</a></div>
     </div>
   </section>
 
-  <section id="onde" class="local">
+  <section id="onde">
     <div class="wrap local-grid">
       <div>
-        <span class="tag reveal">Onde estamos</span>
-        <h2 class="h2 reveal">No Dom Bosco, <em class="acc">em BH.</em></h2>
-        <div class="info reveal">
-          <div><svg><use href="#pin"/></svg><p><b>Rua João de Carvalho, 50</b><span>Dom Bosco · Belo Horizonte, MG</span></p></div>
+        <h2 class="h2">No Dom Bosco, em BH.</h2>
+        <div class="info">
+          <div><svg><use href="#pin"/></svg><p><b>Rua João de Carvalho, 50</b><span>Dom Bosco, Belo Horizonte, MG</span></p></div>
           <div><svg><use href="#wa"/></svg><p><b>(31) 98114-0771</b><span>Agendamentos pelo WhatsApp</span></p></div>
           <div><svg><use href="#ig"/></svg><p><b>@espacohumanae</b><span>Acompanhe no Instagram</span></p></div>
         </div>
-        <div class="ctas reveal">
+        <div class="ctas">
           <a class="btn btn-main wa" href="#" target="_blank" rel="noopener" data-msg="Olá! Vim pelo site e quero agendar uma avaliação no Espaço Humanae."><svg><use href="#wa"/></svg>Agendar avaliação</a>
           <a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Jo%C3%A3o+de+Carvalho%2C+50+Dom+Bosco+Belo+Horizonte" target="_blank" rel="noopener">Abrir no mapa</a>
         </div>
       </div>
-      <div class="map reveal">
+      <div class="map">
         <iframe title="Mapa do Espaço Humanae" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Rua%20Jo%C3%A3o%20de%20Carvalho%2C%2050%20-%20Dom%20Bosco%2C%20Belo%20Horizonte%20-%20MG&amp;z=16&amp;output=embed"></iframe>
       </div>
     </div>
@@ -405,9 +412,8 @@ footer a:hover{color:#fff}
 
   <section id="duvidas">
     <div class="wrap">
-      <span class="tag reveal">Dúvidas</span>
-      <h2 class="h2 reveal">Perguntas <em class="acc">frequentes</em></h2>
-      <div class="faq reveal">
+      <h2 class="h2">Perguntas frequentes</h2>
+      <div class="faq">
         <details><summary>Por onde eu começo?</summary><p>Pela avaliação. Nela entendemos o seu momento, a sua dor ou o seu objetivo, e indicamos quais áreas fazem sentido para você.</p></details>
         <details><summary>Preciso fazer todas as especialidades?</summary><p>Não. Você pode fazer só o que precisa. A vantagem de estar tudo no mesmo lugar é que, quando faz sentido combinar, a equipe já trabalha junta.</p></details>
         <details><summary>Vocês atendem quem nunca treinou?</summary><p>Sim. Atendemos desde quem está começando ou voltando depois de uma lesão até atletas buscando performance.</p></details>
@@ -417,41 +423,59 @@ footer a:hover{color:#fff}
   </section>
 
   <section class="final">
-    <img class="tree" src="/assets/logo-arvore.webp" alt="" aria-hidden="true">
-    <div class="wrap">
-      <span class="tag reveal">Seu próximo passo</span>
-      <h2 class="reveal">Transformar vidas é o <em class="acc">nosso maior lema.</em></h2>
-      <p class="lead reveal">Se você sente que precisa reorganizar a sua saúde e não sabe por onde começar, a gente te ajuda.</p>
-      <div class="ctas reveal">
-        <a class="btn btn-main wa" href="#" target="_blank" rel="noopener" data-msg="Olá! Vim pelo site e quero agendar uma avaliação no Espaço Humanae."><svg><use href="#wa"/></svg>Agendar pelo WhatsApp<span class="arr">→</span></a>
-        <a class="btn btn-line" href="https://www.instagram.com/espacohumanae/" target="_blank" rel="noopener"><svg><use href="#ig"/></svg>@espacohumanae</a>
+    <div class="wrap final-grid">
+      <div>
+        <h2>Transformar vidas é o nosso maior lema.</h2>
+        <p class="lead">Se você sente que precisa reorganizar a sua saúde e não sabe por onde começar, a gente te ajuda.</p>
+        <div class="ctas">
+          <a class="btn btn-main wa" href="#" target="_blank" rel="noopener" data-msg="Olá! Vim pelo site e quero agendar uma avaliação no Espaço Humanae."><svg><use href="#wa"/></svg>Agendar pelo WhatsApp</a>
+          <a class="btn btn-line" href="https://www.instagram.com/espacohumanae/" target="_blank" rel="noopener"><svg><use href="#ig"/></svg>@espacohumanae</a>
+        </div>
       </div>
+      <svg class="full" aria-hidden="true"><use href="#treeSym"/></svg>
     </div>
   </section>
 </main>
 
 <footer>
   <div class="wrap">
-    <a class="brand" href="#topo"><img src="/assets/logo-arvore.webp" alt="" width="46" height="46"><span><b>Espaço Humanae</b><small>Rua João de Carvalho, 50 · Dom Bosco · BH</small></span></a>
+    <a class="brand" href="#topo"><svg aria-hidden="true"><use href="#treeSym"/></svg><span><b>Espaço Humanae</b><small>Rua João de Carvalho, 50, Dom Bosco, BH</small></span></a>
     <div class="flinks"><a class="wa" href="#" target="_blank" rel="noopener" data-msg="Olá! Vim pelo site do Espaço Humanae.">WhatsApp (31) 98114-0771</a><a href="https://www.instagram.com/espacohumanae/" target="_blank" rel="noopener">Instagram</a></div>
     <span>© 2026 Espaço Humanae</span>
   </div>
 </footer>
 
-<div class="dock" id="dock"><div class="inner"><img src="/assets/logo-arvore.webp" alt="" width="34" height="34"><p><b>Agende sua avaliação</b>Resposta rápida no WhatsApp</p><a class="btn btn-main wa" href="#" target="_blank" rel="noopener" data-msg="Olá! Vim pelo site e quero agendar uma avaliação no Espaço Humanae."><svg><use href="#wa"/></svg>Agendar</a></div></div>
+<div class="dock" id="dock"><div class="inner"><p><b>Agende sua avaliação</b>Resposta rápida no WhatsApp</p><a class="btn btn-main wa" href="#" target="_blank" rel="noopener" data-msg="Olá! Vim pelo site e quero agendar uma avaliação no Espaço Humanae."><svg><use href="#wa"/></svg>Agendar</a></div></div>
 
 <script>
 const WHATS="5531981140771";
 document.querySelectorAll("a.wa").forEach(a=>{a.href="https://wa.me/"+WHATS+"?text="+encodeURIComponent(a.dataset.msg||"Olá!")});
-document.documentElement.classList.add("js");
-const band=document.getElementById("band");band.innerHTML+=band.innerHTML;
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.remove("pending");io.unobserve(e.target)}}),{rootMargin:"0px 0px -8% 0px"});
-document.querySelectorAll(".reveal").forEach(el=>{if(el.getBoundingClientRect().top>innerHeight*.92){el.classList.add("pending");io.observe(el)}});
+
+/* Árvore que cresce com a rolagem */
+const still=matchMedia("(prefers-reduced-motion: reduce)").matches;
+const grove=document.getElementById("grove");
+const sym=document.getElementById("treeSym");
+[...sym.children].forEach(n=>grove.appendChild(n.cloneNode(true)));
+const canopy=grove.querySelector(".canopy");
+const leaves=[...canopy.children].map(p=>({el:p,o:+p.dataset.o,on:false}));
+function grow(){
+  const max=document.documentElement.scrollHeight-innerHeight;
+  const p=still?1:Math.min(1,.2+(max>0?scrollY/max:1)*1.3);
+  for(const l of leaves){const v=l.o<=p;if(v!==l.on){l.on=v;l.el.classList.toggle("on",v)}}
+}
+if(!still){
+  let tx=0,cur=0,raf=0;
+  addEventListener("pointermove",e=>{tx=((e.clientX/innerWidth)-.5)*3;if(!raf)raf=requestAnimationFrame(sway)},{passive:true});
+  function sway(){cur+=(tx-cur)*.06;canopy.style.setProperty("--sw",cur.toFixed(3)+"deg");raf=Math.abs(tx-cur)>.01?requestAnimationFrame(sway):0}
+}
+
 const nav=document.getElementById("nav"),dock=document.getElementById("dock"),fin=document.querySelector(".final");
-function onScroll(){const y=scrollY;nav.classList.toggle("scrolled",y>10);
-document.querySelectorAll(".reveal.pending").forEach(el=>{if(el.getBoundingClientRect().top<innerHeight)el.classList.remove("pending")});
-const f=fin.getBoundingClientRect();dock.classList.toggle("show",y>innerHeight*.8&&f.top>innerHeight*.6)}
-addEventListener("scroll",onScroll,{passive:true});onScroll();
+let tick=false;
+function onScroll(){tick=false;const y=scrollY;nav.classList.toggle("scrolled",y>10);
+  const f=fin.getBoundingClientRect();dock.classList.toggle("show",y>innerHeight*.8&&f.top>innerHeight*.6);grow()}
+addEventListener("scroll",()=>{if(!tick){tick=true;requestAnimationFrame(onScroll)}},{passive:true});
+addEventListener("resize",onScroll);
+onScroll();
 </script>
 </body>
 </html>
