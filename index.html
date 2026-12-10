@@ -47,7 +47,7 @@ a{color:inherit}
 img{max-width:100%;display:block}
 p{margin:0}
 h1,h2,h3{font-family:var(--f-head);font-weight:700;line-height:1;margin:0;letter-spacing:-.025em;text-wrap:balance}
-.wrap{width:100%;max-width:1200px;margin:0 auto;padding-inline:max(20px,env(safe-area-inset-left,0px))}
+.wrap{width:100%;max-width:1440px;margin:0 auto;padding-inline:max(20px,clamp(20px,4.5vw,72px),env(safe-area-inset-left,0px))}
 section{padding-block:clamp(80px,11vw,140px)}
 main{position:relative;z-index:1}
 main:focus{outline:none}
@@ -66,17 +66,19 @@ main:focus{outline:none}
 .arch{border-radius:var(--arch)}
 
 /* Árvore de fundo */
-.grove{position:fixed;z-index:0;right:max(-60px,-3vw);bottom:-3vh;height:min(94vh,880px);height:min(94dvh,880px);aspect-ratio:711/795;color:var(--sage-600);--lf:var(--sage);opacity:.13;pointer-events:none}
+.grove{position:fixed;z-index:0;right:max(-60px,-3vw);bottom:-3vh;height:min(94vh,880px);height:min(94dvh,880px);aspect-ratio:711/795;color:var(--sage-600);--lf:#7fa774;opacity:.26;pointer-events:none}
 .grove svg{width:100%;height:100%;overflow:visible}
 .grove .canopy{transform-box:view-box;transform-origin:355px 520px;transform:rotate(var(--sw,0deg))}
 .grove .canopy path{transform-box:fill-box;transform-origin:50% 50%;transform:scale(0);opacity:0}
 .grove .canopy path.on{transform:none;opacity:1}
 @media (prefers-reduced-motion:no-preference){
-  .grove .canopy path{transition:transform .9s var(--ease),opacity .6s}
+  .grove .canopy path{transition:transform .8s cubic-bezier(.34,1.56,.64,1),opacity .4s}
+  .grove svg{animation:breathe 7s ease-in-out infinite alternate;transform-origin:50% 100%}
+  @keyframes breathe{from{rotate:-.8deg}to{rotate:.8deg}}
   .grove .trunk{animation:grow 1.6s var(--ease) both .2s}
   @keyframes grow{from{clip-path:inset(100% 0 0 0)}to{clip-path:inset(0 0 0 0)}}
 }
-@media (max-width:900px){.grove{right:-34vw;height:72vh;opacity:.1}}
+@media (max-width:900px){.grove{right:-34vw;height:72vh;opacity:.16}}
 
 /* Nav */
 .nav{position:sticky;top:0;z-index:50;background:rgba(243,246,239,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid transparent;transition:border-color .3s}
@@ -99,14 +101,14 @@ main:focus{outline:none}
 .hero-grid>*{min-width:0}
 .where{display:flex;align-items:center;gap:10px;font:500 15px/1.3 var(--f-body);color:var(--sage-600)}
 .where svg{width:18px;height:18px;flex:none}
-.hero h1{font-size:clamp(50px,7vw,100px);margin-top:22px;max-width:11ch}
+.hero h1{font-size:clamp(50px,7.2vw,116px);margin-top:22px;max-width:11ch}
 .hero h1 .l{display:block}
 .hero .lead{margin-top:26px;font-size:clamp(18px,1.6vw,20px);color:#455248}
 .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
 .for{margin-top:40px;padding-top:22px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 22px}
 .for p{font-size:14px;color:var(--muted);flex-basis:100%}
 .for span{font:600 clamp(19px,1.8vw,22px)/1.2 var(--f-head);letter-spacing:-.01em;color:var(--forest)}
-.stage{position:relative;justify-self:end;width:min(100%,470px)}
+.stage{position:relative;justify-self:end;width:min(100%,560px)}
 .stage .main{aspect-ratio:4/5}
 .stage .main img{object-position:45% 40%}
 .stage .dot{position:absolute;left:-14%;bottom:0;width:46%;aspect-ratio:1;border-radius:50%;border:8px solid var(--bg);box-shadow:0 30px 60px -30px rgba(30,50,35,.45)}
@@ -119,10 +121,16 @@ main:focus{outline:none}
 .intro{display:grid;grid-template-columns:1fr 1fr;gap:28px clamp(32px,6vw,88px);align-items:end}
 .intro .lead{margin-top:0}
 @media (max-width:880px){.intro{grid-template-columns:1fr}}
-.spec{display:grid;grid-template-columns:5fr 6fr;gap:clamp(32px,6vw,96px);align-items:center;margin-top:clamp(64px,8vw,110px)}
+.spec{display:grid;grid-template-columns:5fr 6fr;align-items:stretch;min-height:min(86vh,820px);width:100vw;margin:clamp(64px,8vw,112px) 0 0 calc(50% - 50vw)}
+.spec+.spec{margin-top:clamp(20px,2vw,28px)}
 .spec>*{min-width:0}
-.spec .ph{aspect-ratio:4/5;max-width:460px;width:100%}
-.spec.flip .ph{order:2;justify-self:end}
+.spec .ph{position:relative;height:100%;min-height:520px;border-radius:0 44px 44px 0}
+.spec.flip{grid-template-columns:6fr 5fr}
+.spec.flip .ph{order:2;border-radius:44px 0 0 44px}
+.spec .txt{align-self:center;padding:clamp(40px,5vw,96px) clamp(24px,6vw,120px);max-width:760px}
+.spec.flip .txt{justify-self:end}
+.spec .ph img{position:absolute;inset:0}
+
 .spec h3{font-size:clamp(32px,3.4vw,46px);max-width:13ch}
 .spec .area{display:block;font:600 15px/1 var(--f-body);color:var(--sage-600);margin-bottom:16px}
 .spec .d{margin-top:16px;color:var(--muted);max-width:32em}
@@ -132,7 +140,33 @@ main:focus{outline:none}
 .list li small{font:400 14px/1.3 var(--f-body);color:var(--muted);letter-spacing:0;text-align:right}
 .chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
 .chips span{padding:11px 16px;border-radius:999px;background:var(--paper);border:1px solid var(--line);color:var(--forest);font:600 15px/1 var(--f-body)}
-@media (max-width:880px){.spec{grid-template-columns:1fr}.spec .ph,.spec.flip .ph{order:0;justify-self:center;max-width:420px}}
+@media (max-width:880px){.spec,.spec.flip{grid-template-columns:1fr;min-height:0}.spec .ph,.spec.flip .ph{order:0;height:min(64svh,560px);min-height:0;border-radius:0 0 32px 32px}.spec .txt{padding:32px 20px 8px}}
+
+
+/* Mapa de conexões (galhos) */
+.intro-map{align-items:center}
+.intro-map .lead{margin-top:24px}
+.galhos{width:100%;max-width:640px;justify-self:end;overflow:visible}
+.galhos .br,.galhos .trunk-l{fill:none;stroke:var(--forest);stroke-width:3;stroke-linecap:round}
+.galhos .ln{stroke:var(--sage);stroke-width:1.5;stroke-dasharray:.02 .02;opacity:.7}
+.galhos .nd circle{fill:var(--bg);stroke:var(--forest);stroke-width:3}
+.galhos .nd text{font:600 19px var(--f-head);fill:var(--ink);letter-spacing:-.01em}
+.galhos .you circle{fill:var(--forest)}
+.galhos .you text{font:700 15px var(--f-head);fill:#fff}
+.galhos .nd{cursor:default}
+.galhos .nd:hover circle{fill:var(--leaf)}
+@media (prefers-reduced-motion:no-preference){
+  .js .galhos .br,.js .galhos .trunk-l{stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 1.1s cubic-bezier(.65,0,.35,1)}
+  .js .galhos .br{transition-delay:calc(.35s + var(--i)*.12s)}
+  .js .galhos .ln{opacity:0;transition:opacity .8s;transition-delay:calc(1.3s + var(--i)*.08s)}
+  .js .galhos .nd{opacity:0;transform-box:fill-box;transform-origin:center;scale:.6;transition:opacity .5s,scale .6s cubic-bezier(.34,1.56,.64,1);transition-delay:calc(1s + var(--i)*.12s)}
+  .js .galhos.drawn .br,.js .galhos.drawn .trunk-l{stroke-dashoffset:0}
+  .js .galhos.drawn .ln{opacity:.7}
+  .js .galhos.drawn .nd{opacity:1;scale:1}
+  .js .galhos.drawn .ln{animation:flow 2.4s linear infinite}
+  @keyframes flow{to{stroke-dashoffset:-.4}}
+}
+@media (max-width:880px){.galhos{justify-self:center;margin-top:8px}.galhos .nd text{font-size:27px}.galhos .you text{font-size:19px}}
 
 /* Método */
 .steps{list-style:none;padding:0;margin:clamp(48px,6vw,72px) 0 0;display:grid;grid-template-columns:repeat(4,1fr);gap:28px;position:relative}
@@ -161,8 +195,8 @@ main:focus{outline:none}
 .ring{position:relative;width:min(100%,320px);justify-self:center}
 .ring .ph{aspect-ratio:1;border-radius:50%;background:#8fa88a}
 .ring .ph img{object-position:52% 0%;transform:scale(1.02)}
-.ring::after{content:"";position:absolute;inset:-14px;border-radius:50%;border:2px solid var(--sage);opacity:.55;pointer-events:none}
-.ring .yrs{position:absolute;right:-6%;bottom:-6%;width:112px;height:112px;border-radius:50%;display:grid;place-content:center;text-align:center;background:var(--leaf);color:var(--forest-900);box-shadow:0 0 0 7px var(--bg)}
+.ring::after{content:"";position:absolute;z-index:0;inset:-14px;border-radius:50%;border:2px solid var(--sage);opacity:.55;pointer-events:none}
+.ring .yrs{z-index:2;position:absolute;right:-6%;bottom:-6%;width:112px;height:112px;border-radius:50%;display:grid;place-content:center;text-align:center;background:var(--leaf);color:var(--forest-900);box-shadow:0 0 0 7px var(--bg)}
 .yrs b{display:block;font:800 34px/.9 var(--f-head)}
 .yrs span{font:600 12px/1.2 var(--f-body)}
 .people{margin-top:34px;display:grid;gap:0;max-width:540px}
@@ -327,14 +361,23 @@ footer a:hover{color:#fff}
 
   <section id="especialidades">
     <div class="wrap">
-      <div class="intro">
-        <h2 class="h2">As especialidades trabalham juntas, no mesmo endereço.</h2>
-        <p class="lead">Cada área conversa com a outra. O fisioterapeuta sabe o que o seu treino pede, o treino respeita a sua recuperação e a nutrição acompanha os dois.</p>
+      <div class="intro intro-map">
+        <div>
+          <h2 class="h2">As especialidades trabalham juntas, no mesmo endereço.</h2>
+          <p class="lead">Cada área conversa com a outra. O fisioterapeuta sabe o que o seu treino pede, o treino respeita a sua recuperação e a nutrição acompanha os dois.</p>
+        </div>
+        <svg class="galhos" viewBox="-70 30 740 440" role="img" aria-label="Diagrama: você no centro, ligado a fisioterapia, quiropraxia, personal trainer, nutrição, psicologia e injetáveis, que também se ligam entre si">
+          <g class="links"><line class="ln" style="--i:0" pathLength="1" x1="70" y1="300" x2="112" y2="150"/><line class="ln" style="--i:1" pathLength="1" x1="112" y1="150" x2="300" y2="56"/><line class="ln" style="--i:2" pathLength="1" x1="300" y1="56" x2="488" y2="150"/><line class="ln" style="--i:3" pathLength="1" x1="488" y1="150" x2="530" y2="300"/><line class="ln" style="--i:4" pathLength="1" x1="112" y1="150" x2="300" y2="205"/><line class="ln" style="--i:5" pathLength="1" x1="488" y1="150" x2="300" y2="205"/><line class="ln" style="--i:6" pathLength="1" x1="70" y1="300" x2="300" y2="205"/><line class="ln" style="--i:7" pathLength="1" x1="530" y1="300" x2="300" y2="205"/></g>
+          <path class="trunk-l" pathLength="1" d="M300 440 L300 350"/>
+          <g class="branches"><path class="br" style="--i:0" pathLength="1" d="M300 350 C300 322 70 318 70 300"/><path class="br" style="--i:1" pathLength="1" d="M300 350 C300 240 112 220 112 150"/><path class="br" style="--i:2" pathLength="1" d="M300 350 C300 188 300 159 300 56"/><path class="br" style="--i:3" pathLength="1" d="M300 350 C300 240 488 220 488 150"/><path class="br" style="--i:4" pathLength="1" d="M300 350 C300 322 530 318 530 300"/><path class="br" style="--i:5" pathLength="1" d="M300 350 C300 270 300 256 300 205"/></g>
+          <g class="nd" style="--i:0"><circle cx="70" cy="300" r="9"/><text x="54" y="306" text-anchor="end">Fisioterapia</text></g><g class="nd" style="--i:1"><circle cx="112" cy="150" r="9"/><text x="96" y="156" text-anchor="end">Quiropraxia</text></g><g class="nd" style="--i:2"><circle cx="300" cy="56" r="9"/><text x="300" y="38" text-anchor="middle">Personal trainer</text></g><g class="nd" style="--i:3"><circle cx="488" cy="150" r="9"/><text x="504" y="156" text-anchor="start">Nutrição</text></g><g class="nd" style="--i:4"><circle cx="530" cy="300" r="9"/><text x="546" y="306" text-anchor="start">Psicologia</text></g><g class="nd" style="--i:5"><circle cx="300" cy="205" r="9"/><text x="318" y="198" text-anchor="start">Injetáveis</text></g>
+          <g class="you"><circle cx="300" cy="440" r="24"/><text x="300" y="446" text-anchor="middle">Você</text></g>
+        </svg>
       </div>
 
       <article class="spec">
-        <figure class="ph arch"><img src="/assets/treino-mobilidade.webp" alt="Paciente fazendo exercício de mobilidade com elástico" loading="lazy" width="529" height="939" style="object-position:50% 45%"></figure>
-        <div>
+        <figure class="ph"><img src="/assets/treino-mobilidade.webp" alt="Paciente fazendo exercício de mobilidade com elástico" loading="lazy" width="529" height="939" style="object-position:50% 45%"></figure>
+        <div class="txt">
           <span class="area">Prevenção e reabilitação</span>
           <h3>Sair da dor e voltar a se mover bem</h3>
           <p class="d">Tratamento para dores, lesões e tensões do dia a dia, com técnicas manuais e recursos modernos.</p>
@@ -349,8 +392,8 @@ footer a:hover{color:#fff}
       </article>
 
       <article class="spec flip">
-        <figure class="ph arch"><img src="/assets/igor-nutricao.webp" alt="Igor Vieira, nutricionista, com adipômetro e uma maçã" loading="lazy" width="529" height="939" style="object-position:50% 30%"></figure>
-        <div>
+        <figure class="ph"><img src="/assets/igor-nutricao.webp" alt="Igor Vieira, nutricionista, com adipômetro e uma maçã" loading="lazy" width="529" height="939" style="object-position:50% 30%"></figure>
+        <div class="txt">
           <span class="area">Saúde e performance</span>
           <h3>Energia, força e resultado que dura</h3>
           <p class="d">Treino e alimentação montados para o seu objetivo, de quem está começando a atletas.</p>
@@ -364,8 +407,8 @@ footer a:hover{color:#fff}
       </article>
 
       <article class="spec">
-        <figure class="ph arch"><img src="/assets/lohana-injetavel.webp" alt="Dra. Lohana Coelho aplicando protocolo injetável em paciente" loading="lazy" width="704" height="939" style="object-position:50% 30%"></figure>
-        <div>
+        <figure class="ph"><img src="/assets/lohana-injetavel.webp" alt="Dra. Lohana Coelho aplicando protocolo injetável em paciente" loading="lazy" width="704" height="939" style="object-position:50% 30%"></figure>
+        <div class="txt">
           <span class="area">Saúde em cada detalhe</span>
           <h3>Protocolos injetáveis personalizados</h3>
           <p class="d">Cuidado de dentro para fora, indicado depois da avaliação e sempre acompanhado pela equipe.</p>
@@ -500,6 +543,11 @@ footer a:hover{color:#fff}
 const WHATS="5531981140771";
 document.querySelectorAll("a.wa").forEach(a=>{a.href="https://wa.me/"+WHATS+"?text="+encodeURIComponent(a.dataset.msg||"Olá!")});
 
+
+document.documentElement.classList.add("js");
+const map=document.querySelector(".galhos");
+if(map){const mo=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){map.classList.add("drawn");mo.disconnect()}}),{threshold:.35});mo.observe(map)}
+
 /* Árvore que cresce com a rolagem */
 const still=matchMedia("(prefers-reduced-motion: reduce)").matches;
 const grove=document.getElementById("grove");
@@ -509,7 +557,7 @@ const canopy=grove.querySelector(".canopy");
 const leaves=[...canopy.children].map(p=>({el:p,o:+p.dataset.o,on:false}));
 function grow(){
   const max=document.documentElement.scrollHeight-innerHeight;
-  const p=still?1:Math.min(1,.2+(max>0?scrollY/max:1)*1.3);
+  const p=still?1:Math.min(1,.1+(max>0?scrollY/max:1)*1.25);
   for(const l of leaves){const v=l.o<=p;if(v!==l.on){l.on=v;l.el.classList.toggle("on",v)}}
 }
 if(!still){
