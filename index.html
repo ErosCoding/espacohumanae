@@ -1,0 +1,457 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Espaço Humanae | Clínica Integrativa em BH</title>
+<meta name="description" content="Clínica de saúde e movimento integrado no Dom Bosco, Belo Horizonte. Fisioterapia, quiropraxia, nutrição, personal trainer, psicologia e protocolos injetáveis no mesmo lugar.">
+<meta name="theme-color" content="#2f4a35">
+<meta property="og:title" content="Espaço Humanae | Clínica Integrativa em BH">
+<meta property="og:description" content="Fisioterapia, treino, nutrição e psicologia integrados. Espaço humanizado, especializado em você.">
+<meta property="og:image" content="/assets/logo-arvore.webp">
+<meta property="og:type" content="website">
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@500;600;700;800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&family=Instrument+Serif:ital@1&display=swap">
+<style>
+:root{
+  --cream:#f7f8f2;
+  --paper:#ffffff;
+  --sage-50:#eef3e6;
+  --sage-100:#dfe9cf;
+  --leaf:#bcd39c;
+  --sage:#7d9b76;
+  --sage-600:#5f7d59;
+  --forest:#2f4a35;
+  --forest-900:#1f3324;
+  --ink:#1b241d;
+  --muted:#5e6b60;
+  --line:rgba(27,36,29,.1);
+  --f-head:"League Spartan","Helvetica Neue",Arial,sans-serif;
+  --f-body:"DM Sans","Helvetica Neue",Arial,sans-serif;
+  --f-accent:"Instrument Serif",Georgia,serif;
+  --ease:cubic-bezier(.2,.8,.2,1);
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font:400 17px/1.65 var(--f-body);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+[hidden]{display:none!important}
+a{color:inherit}
+img{max-width:100%;display:block}
+p{margin:0}
+h1,h2,h3{font-family:var(--f-head);font-weight:700;line-height:1.02;margin:0;letter-spacing:-.02em;text-wrap:balance}
+em.acc{font-family:var(--f-accent);font-style:italic;font-weight:400;letter-spacing:0;color:var(--sage-600)}
+.wrap{width:100%;max-width:1200px;margin:0 auto;padding-inline:max(16px,env(safe-area-inset-left,0px))}
+section{padding-block:clamp(72px,10vw,128px)}
+:focus-visible{outline:2px solid var(--sage-600);outline-offset:3px}
+.tag{display:inline-flex;align-items:center;gap:10px;font:600 12px/1 var(--f-body);letter-spacing:.18em;text-transform:uppercase;color:var(--sage-600)}
+.tag::before{content:"";width:22px;height:2px;border-radius:2px;background:var(--leaf)}
+.h2{font-size:clamp(38px,5.4vw,68px);margin-top:16px}
+.lead{color:var(--muted);max-width:38em;margin-top:18px;font-size:clamp(17px,1.5vw,19px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 26px;border-radius:999px;font:600 16px/1 var(--f-body);text-decoration:none;border:1.5px solid transparent;cursor:pointer;white-space:nowrap;transition:transform .25s var(--ease),background .2s,border-color .2s,color .2s}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-main{background:var(--forest);color:#fff}
+.btn-main:hover{background:var(--forest-900);transform:translateY(-2px)}
+.btn-line{border-color:rgba(27,36,29,.2);color:var(--ink);background:transparent}
+.btn-line:hover{border-color:var(--forest);transform:translateY(-2px)}
+.btn .arr{transition:translate .25s var(--ease)}
+.btn:hover .arr{translate:4px 0}
+
+/* Nav */
+.nav{position:sticky;top:0;z-index:50;background:rgba(247,248,242,.88);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid transparent;transition:border-color .3s}
+.nav.scrolled{border-color:var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:76px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand img{width:46px;height:46px}
+.brand b{display:block;font:800 21px/.9 var(--f-head);letter-spacing:-.02em}
+.brand small{display:block;margin-top:4px;font:500 11px/1 var(--f-body);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.links{display:flex;gap:30px;font:500 15px/1 var(--f-body)}
+.links a{text-decoration:none;color:var(--muted);transition:color .2s}
+.links a:hover{color:var(--ink)}
+.nav .btn{min-height:46px;padding:0 20px;font-size:15px}
+@media (max-width:960px){.links{display:none}}
+@media (max-width:460px){.nav .btn span{display:none}.nav .btn{padding:0 14px}.brand small{display:none}}
+
+/* Hero */
+.hero{position:relative;overflow:hidden;padding-block:clamp(36px,6vw,84px) clamp(64px,8vw,110px)}
+.hero::before{content:"";position:absolute;z-index:-1;right:-12vw;top:-14vw;width:58vw;height:58vw;max-width:820px;max-height:820px;border-radius:50%;background:radial-gradient(circle,var(--sage-100),transparent 68%)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(32px,5vw,72px);align-items:center}
+.hero-grid>*{min-width:0}
+.pill{display:inline-flex;align-items:center;gap:10px;padding:8px 16px 8px 10px;border-radius:999px;background:var(--paper);border:1px solid var(--line);font:500 14px/1.2 var(--f-body);color:var(--muted)}
+.pill i{width:9px;height:9px;border-radius:50%;background:#3fae6a;flex:none}
+.hero h1{font-size:clamp(48px,6.8vw,96px);margin-top:24px}
+.hero h1 .w{display:inline-block}
+.hero .lead{margin-top:22px;font-size:clamp(18px,1.6vw,20px);color:#45524a}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.pains{display:flex;flex-wrap:wrap;gap:10px;margin-top:34px}
+.pains span{display:inline-flex;align-items:center;gap:8px;padding:9px 14px;border-radius:12px;background:var(--sage-50);font:500 14px/1 var(--f-body);color:var(--forest)}
+.pains span::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--sage)}
+.collage{position:relative;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:auto auto;gap:14px;max-width:540px;justify-self:center;width:100%}
+.collage figure{margin:0;overflow:hidden;border-radius:26px;background:var(--sage-100)}
+.collage img{width:100%;height:100%;object-fit:cover}
+.collage .a{grid-row:span 2;aspect-ratio:9/14;border-radius:200px 200px 26px 26px}
+.collage .b{aspect-ratio:1/1}
+.collage .c{aspect-ratio:1/1}
+.collage .seal{position:absolute;left:-18px;bottom:22%;display:flex;align-items:center;gap:12px;padding:12px 18px 12px 12px;border-radius:18px;background:var(--paper);box-shadow:0 22px 44px -26px rgba(31,51,36,.45);border:1px solid var(--line)}
+.seal img{width:44px;height:44px}
+.seal b{display:block;font:700 18px/1 var(--f-head)}
+.seal span{font-size:13px;color:var(--muted)}
+@media (max-width:900px){.hero-grid{grid-template-columns:1fr}.collage{max-width:460px;margin-top:8px}.collage .seal{left:-4px}}
+
+/* Faixa */
+.band{background:var(--forest);color:#fff;overflow:hidden}
+.band .track{display:flex;width:max-content}
+.band span{display:flex;align-items:center;gap:28px;padding:18px 14px;font:600 clamp(20px,2.2vw,26px)/1 var(--f-head);white-space:nowrap;letter-spacing:-.01em}
+.band span::after{content:"";width:8px;height:8px;border-radius:50%;background:var(--leaf)}
+@media (prefers-reduced-motion:no-preference){.band .track{animation:marq 42s linear infinite}@keyframes marq{to{translate:-50% 0}}}
+
+/* Especialidades */
+.areas{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:56px}
+.area{position:relative;overflow:hidden;padding:clamp(26px,3vw,40px);border-radius:28px;background:var(--paper);border:1px solid var(--line);min-width:0}
+.area.dark{background:var(--forest);color:#fff;border-color:transparent}
+.area .k{font:600 12px/1 var(--f-body);letter-spacing:.16em;text-transform:uppercase;color:var(--sage-600)}
+.area.dark .k{color:var(--leaf)}
+.area h3{font-size:clamp(30px,3vw,40px);margin-top:12px}
+.area p.d{margin-top:10px;color:var(--muted)}
+.area.dark p.d{color:#c9d6c8}
+.list{list-style:none;padding:0;margin:26px 0 0;display:grid;gap:0}
+.list li{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:15px 0;border-top:1px solid var(--line);font:600 18px/1.25 var(--f-head);letter-spacing:-.01em}
+.area.dark .list li{border-color:rgba(255,255,255,.14)}
+.list li small{font:400 14px/1.3 var(--f-body);color:var(--muted);letter-spacing:0;text-align:right}
+.area.dark .list li small{color:#b5c5b3}
+.inj{grid-column:1/-1;display:grid;grid-template-columns:.9fr 1.1fr;gap:0;padding:0}
+.inj .txt{padding:clamp(26px,3vw,44px)}
+.inj figure{margin:0;height:420px}
+.inj figure img{width:100%;height:100%;object-fit:cover}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.chips span{padding:10px 14px;border-radius:12px;background:var(--sage-50);color:var(--forest);font:600 15px/1 var(--f-body)}
+@media (max-width:880px){.areas{grid-template-columns:1fr}.inj{grid-template-columns:1fr}.inj figure{height:300px}}
+
+/* Método */
+.method{background:var(--sage-50)}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:56px;counter-reset:s}
+.step{position:relative;padding:28px 24px;border-radius:24px;background:var(--paper);min-width:0}
+.step::before{counter-increment:s;content:"0" counter(s);display:block;font:800 15px/1 var(--f-head);color:var(--sage-600);letter-spacing:.06em}
+.step h3{font-size:26px;margin-top:22px}
+.step p{margin-top:10px;color:var(--muted);font-size:16px}
+.offer{margin-top:22px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px;padding:24px clamp(22px,3vw,34px);border-radius:24px;background:var(--forest);color:#fff}
+.offer b{display:block;font:700 clamp(22px,2.2vw,28px)/1.1 var(--f-head)}
+.offer span{color:#c9d6c8;font-size:15px}
+.offer .btn-main{background:#fff;color:var(--forest)}
+.offer .btn-main:hover{background:var(--sage-100)}
+@media (max-width:960px){.steps{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.steps{grid-template-columns:1fr}.offer .btn{width:100%}}
+
+/* Quem somos */
+.about{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,5vw,80px);align-items:center}
+.about>*{min-width:0}
+.about figure{margin:0;position:relative}
+.about figure .ph{border-radius:28px;overflow:hidden;background:var(--sage-100);aspect-ratio:650/349}
+.about figure .ph img{width:100%;height:100%;object-fit:cover}
+.about figure .yrs{position:absolute;right:-10px;bottom:-26px;padding:16px 20px;border-radius:20px;background:var(--leaf);color:var(--forest-900)}
+.yrs b{display:block;font:800 42px/.9 var(--f-head)}
+.yrs span{font:600 13px/1.2 var(--f-body)}
+.people{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:30px}
+.person{padding:20px;border-radius:20px;background:var(--paper);border:1px solid var(--line)}
+.person b{display:block;font:700 21px/1.1 var(--f-head)}
+.person span{display:block;margin-top:6px;font-size:14px;color:var(--muted);line-height:1.45}
+.person a{display:inline-block;margin-top:10px;font:600 14px/1 var(--f-body);color:var(--sage-600);text-decoration:none}
+.person a:hover{text-decoration:underline}
+@media (max-width:900px){.about{grid-template-columns:1fr}.about figure .yrs{right:10px}}
+@media (max-width:480px){.people{grid-template-columns:1fr}}
+
+/* Galeria */
+.gallery-sec{padding-top:0}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:44px}
+.gallery figure{margin:0;overflow:hidden;border-radius:22px;aspect-ratio:3/4;background:var(--sage-100)}
+.gallery figure.tall{grid-row:span 2;aspect-ratio:auto}
+.gallery img{width:100%;height:100%;object-fit:cover;transition:scale .8s var(--ease)}
+.gallery figure:hover img{scale:1.04}
+@media (max-width:700px){.gallery{grid-template-columns:1fr 1fr}.gallery figure:first-child{grid-column:1/-1;aspect-ratio:4/3}}
+.ig-line{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;margin-top:22px;color:var(--muted);font-size:15px}
+
+/* Local */
+.local{background:var(--paper)}
+.local-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(28px,4vw,56px);align-items:stretch}
+.local-grid>*{min-width:0}
+.info{display:grid;gap:14px;margin-top:30px}
+.info div{display:flex;gap:14px;align-items:flex-start;padding:18px;border-radius:18px;background:var(--cream)}
+.info svg{width:24px;height:24px;flex:none;color:var(--sage-600);margin-top:2px}
+.info b{display:block;font:700 18px/1.2 var(--f-head)}
+.info span{color:var(--muted);font-size:15px}
+.map{border-radius:28px;overflow:hidden;min-height:380px;background:var(--sage-100);border:1px solid var(--line)}
+.map iframe{display:block;width:100%;height:100%;min-height:380px;border:0}
+@media (max-width:880px){.local-grid{grid-template-columns:1fr}}
+
+/* FAQ */
+.faq{max-width:860px;margin-top:40px;border-top:1px solid var(--line)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 0;font:600 clamp(19px,1.9vw,23px)/1.25 var(--f-head);letter-spacing:-.01em}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--sage-50);font:400 22px/1 var(--f-body);color:var(--forest);transition:rotate .3s var(--ease)}
+.faq details[open] summary::after{rotate:45deg}
+.faq details p{padding:0 0 22px;color:var(--muted);max-width:44em}
+
+/* Final */
+.final{position:relative;overflow:hidden;background:var(--forest);color:#fff;text-align:center}
+.final .tree{position:absolute;left:50%;top:50%;translate:-50% -50%;width:min(80vw,680px);opacity:.07;pointer-events:none}
+.final .tag{color:var(--leaf);justify-content:center}
+.final .tag::before{background:var(--leaf)}
+.final h2{font-size:clamp(44px,7vw,96px);margin-top:18px}
+.final h2 em.acc{color:var(--leaf)}
+.final .lead{margin-inline:auto;color:#c9d6c8}
+.final .ctas{justify-content:center}
+.final .btn-main{background:#fff;color:var(--forest)}
+.final .btn-main:hover{background:var(--sage-100)}
+.final .btn-line{color:#fff;border-color:rgba(255,255,255,.35)}
+.final .btn-line:hover{border-color:#fff}
+.final .wrap{position:relative}
+
+footer{background:var(--forest-900);color:#b5c5b3;padding-block:34px 110px;font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px}
+footer .brand b{color:#fff}
+footer .brand small{color:#b5c5b3}
+footer a{text-decoration:none}
+footer a:hover{color:#fff}
+.flinks{display:flex;flex-wrap:wrap;gap:18px}
+
+/* WhatsApp flutuante */
+.dock{position:fixed;left:0;right:0;bottom:0;z-index:55;padding:12px max(16px,env(safe-area-inset-right,0px)) calc(12px + env(safe-area-inset-bottom,0px));display:flex;justify-content:center;pointer-events:none;translate:0 130%;transition:translate .5s var(--ease)}
+.dock.show{translate:0 0}
+.dock .inner{pointer-events:auto;display:flex;align-items:center;gap:14px;padding:8px 8px 8px 12px;border-radius:999px;background:rgba(255,255,255,.95);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid var(--line);box-shadow:0 20px 40px -24px rgba(31,51,36,.45);max-width:100%}
+.dock img{width:34px;height:34px;flex:none}
+.dock p{font-size:14px;color:var(--muted);line-height:1.3}
+.dock p b{display:block;color:var(--ink)}
+.dock .btn{min-height:46px;padding:0 22px;font-size:15px}
+@media (max-width:520px){.dock p,.dock img{display:none}.dock .inner{width:100%;padding:8px}.dock .btn{flex:1}}
+
+@media (max-width:520px){.ctas .btn{flex:1 1 100%}footer .wrap{flex-direction:column;align-items:flex-start}}
+
+/* Entradas */
+@media (prefers-reduced-motion:no-preference){
+  .js .reveal.pending{opacity:0;translate:0 26px}
+  .reveal{transition:opacity .9s var(--ease),translate .9s var(--ease);transition-delay:var(--d,0s)}
+  .load{animation:rise 1s var(--ease) both;animation-delay:var(--d,0s)}
+  @keyframes rise{from{opacity:.001;translate:0 18px}}
+  .hero h1 .w{animation:rise 1s var(--ease) both;animation-delay:var(--d,0s)}
+  .collage figure{animation:rise 1.1s var(--ease) both}
+  .collage .b{animation-delay:.15s}.collage .c{animation-delay:.3s}
+  .collage .seal{animation:rise 1s var(--ease) both .7s}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.55-3.7 8.24-8.24 8.24Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.16.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07s.89 2.4 1.01 2.56c.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28Z"/></symbol>
+  <symbol id="ig" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></g></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z"/></symbol>
+  <symbol id="clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></g></symbol>
+</svg>
+
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="brand" href="#topo" aria-label="Espaço Humanae, início">
+      <img src="/assets/logo-arvore.webp" alt="" width="46" height="46">
+      <span><b>Espaço Humanae</b><small>Clínica integrativa · BH</small></span>
+    </a>
+    <nav class="links" aria-label="Seções">
+      <a href="#especialidades">Especialidades</a><a href="#metodo">Como funciona</a><a href="#quem-somos">Quem somos</a><a href="#onde">Onde estamos</a>
+    </nav>
+    <a class="btn btn-main wa" href="#" target="_blank" rel="noopener" data-msg="Olá! Vim pelo site e quero agendar uma avaliação no Espaço Humanae."><svg><use href="#wa"/></svg><span>Agendar avaliação</span></a>
+  </div>
+</header>
+
+<main id="topo">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="pill load"><i></i>Clínica de saúde e movimento integrado · Dom Bosco, BH</span>
+        <h1><span class="w" style="--d:.1s">Espaço</span> <span class="w" style="--d:.17s">humanizado,</span> <span class="w" style="--d:.24s"><em class="acc">especializado</em></span> <span class="w" style="--d:.31s"><em class="acc">em você.</em></span></h1>
+        <p class="lead load" style="--d:.45s">Fisioterapia, treino, nutrição e psicologia trabalhando juntos, no mesmo lugar e com um só plano. Para você sair da dor, recuperar a energia e voltar a se movimentar bem.</p>
+        <div class="ctas load" style="--d:.55s">
+          <a class="btn btn-main wa" href="#" target="_blank" rel="noopener" data-msg="Olá! Vim pelo site e quero agendar uma avaliação no Espaço Humanae."><svg><use href="#wa"/></svg>Agendar avaliação<span class="arr">→</span></a>
+          <a class="btn btn-line" href="#especialidades">Ver especialidades</a>
+        </div>
+        <div class="pains load" style="--d:.65s" aria-label="Para quem é">
+          <span>Dor</span><span>Cansaço</span><span>Ganho de peso</span><span>Performance</span>
+        </div>
+      </div>
+      <div class="collage">
+        <figure class="a"><img src="/assets/treino-forca.webp" alt="Treino de força acompanhado no estúdio do Espaço Humanae" width="501" height="889"></figure>
+        <figure class="b"><img src="/assets/igor-paciente.webp" alt="Igor Vieira com paciente no Espaço Humanae" width="501" height="889" style="object-position:50% 35%"></figure>
+        <figure class="c"><img src="/assets/treino-mobilidade.webp" alt="Paciente treinando mobilidade com elástico" width="501" height="889"></figure>
+        <div class="seal"><img src="/assets/logo-arvore.webp" alt="" width="44" height="44"><div><b>+2 anos</b><span>cuidando de BH</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="band" aria-hidden="true"><div class="track" id="band">
+    <span>Fisioterapia</span><span>Quiropraxia</span><span>Personal trainer</span><span>Nutrição</span><span>Psicologia</span><span>Liberação miofascial</span><span>Dry needling</span><span>Protocolos injetáveis</span>
+  </div></div>
+
+  <section id="especialidades">
+    <div class="wrap">
+      <span class="tag reveal">Especialidades</span>
+      <h2 class="h2 reveal">Tudo o que o seu corpo precisa, <em class="acc">em um só lugar.</em></h2>
+      <p class="lead reveal">Cada área conversa com a outra. O fisioterapeuta sabe o que o seu treino pede, o treino respeita a sua recuperação e a nutrição acompanha os dois.</p>
+      <div class="areas">
+        <article class="area reveal">
+          <span class="k">Prevenção e reabilitação</span>
+          <h3>Sair da dor e se mover melhor</h3>
+          <p class="d">Tratamento para dores, lesões e tensões do dia a dia, com técnicas manuais e recursos modernos.</p>
+          <ul class="list">
+            <li>Fisioterapia<small>dor, lesão e pós-cirúrgico</small></li>
+            <li>Quiropraxia<small>coluna e articulações</small></li>
+            <li>Massagem<small>liberação miofascial</small></li>
+            <li>Ventosaterapia</li>
+            <li>Dry needling<small>agulhamento seco</small></li>
+          </ul>
+        </article>
+        <article class="area dark reveal" style="--d:.1s">
+          <span class="k">Saúde e performance</span>
+          <h3>Energia, força e resultado</h3>
+          <p class="d">Treino e alimentação montados para o seu objetivo, de quem está começando a atletas.</p>
+          <ul class="list">
+            <li>Personal trainer<small>treino individual</small></li>
+            <li>Preparação física<small>esporte e corrida</small></li>
+            <li>Nutrição<small>plano alimentar</small></li>
+            <li>Psicologia<small>saúde mental</small></li>
+          </ul>
+        </article>
+        <article class="area inj reveal">
+          <div class="txt">
+            <span class="k">Saúde em cada detalhe</span>
+            <h3>Protocolos injetáveis personalizados</h3>
+            <p class="d">Cuidado de dentro para fora, indicado depois de avaliação e sempre acompanhado pela equipe.</p>
+            <div class="chips"><span>Alívio de dores</span><span>Recuperação muscular</span><span>Suporte imunológico</span><span>Suplementação avançada</span></div>
+          </div>
+          <figure><img src="/assets/soroterapia.webp" alt="Paciente recebendo protocolo injetável na sala de fisioterapia" loading="lazy" width="667" height="889"></figure>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="metodo" class="method">
+    <div class="wrap">
+      <span class="tag reveal">Como funciona</span>
+      <h2 class="h2 reveal">Um caminho claro, <em class="acc">do primeiro dia ao resultado.</em></h2>
+      <p class="lead reveal">Nosso protocolo de avaliação foi desenvolvido ao longo de anos de estudo e prática, com metodologia própria baseada em estudos científicos.</p>
+      <div class="steps">
+        <div class="step reveal"><h3>Avaliação</h3><p>Triagem, anamnese e testes para entender a sua dor, sua rotina e o seu objetivo.</p></div>
+        <div class="step reveal" style="--d:.08s"><h3>Plano integrado</h3><p>Fisioterapia, treino e nutrição combinados num plano feito só para você.</p></div>
+        <div class="step reveal" style="--d:.16s"><h3>Acompanhamento</h3><p>Equipe multidisciplinar perto de você, com ajustes ao longo do caminho.</p></div>
+        <div class="step reveal" style="--d:.24s"><h3>Reavaliações</h3><p>Medimos a evolução para saber o que funcionou e qual é o próximo passo.</p></div>
+      </div>
+      <div class="offer reveal">
+        <div><b>Avaliação Estratégica de Saúde e Movimento</b><span>Atendimento presencial, individual e objetivo para definir o melhor caminho para você.</span></div>
+        <a class="btn btn-main wa" href="#" target="_blank" rel="noopener" data-msg="Olá! Quero agendar a Avaliação Estratégica de Saúde e Movimento."><svg><use href="#wa"/></svg>Quero minha avaliação</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="quem-somos">
+    <div class="wrap about">
+      <figure class="reveal">
+        <div class="ph"><img src="/assets/fundadores.webp" alt="Lohana Coelho e Igor Vieira, fundadores do Espaço Humanae" loading="lazy" width="650" height="349"></div>
+        <div class="yrs"><b>2 anos</b><span>de cuidado e<br>atendimento humanizado</span></div>
+      </figure>
+      <div>
+        <span class="tag reveal">Quem somos</span>
+        <h2 class="h2 reveal">Nascemos de um sonho: <em class="acc">cuidar de gente.</em></h2>
+        <p class="lead reveal">O Espaço Humanae foi criado para cuidar da sua saúde de forma integrativa, especializada e humana. Mais do que pacientes, quem passa por aqui vira parte da nossa história.</p>
+        <div class="people reveal">
+          <div class="person"><b>Lohana Coelho</b><span>Fisioterapeuta. Quiropraxia, injetáveis e suplementação.</span><a href="https://www.instagram.com/lohanafc/" target="_blank" rel="noopener">@lohanafc</a></div>
+          <div class="person"><b>Igor Vieira</b><span>Nutricionista e personal trainer, professor universitário.</span><a href="https://www.instagram.com/igorvieira_nutripersonal/" target="_blank" rel="noopener">@igorvieira_nutripersonal</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="gallery-sec">
+    <div class="wrap">
+      <span class="tag reveal">Nosso espaço</span>
+      <h2 class="h2 reveal">Por dentro do <em class="acc">Humanae.</em></h2>
+      <div class="gallery">
+        <figure class="reveal"><img src="/assets/studio.webp" alt="Estúdio de treino do Espaço Humanae" loading="lazy" width="501" height="889"></figure>
+        <figure class="reveal" style="--d:.08s"><img src="/assets/recepcao.webp" alt="Recepção do Espaço Humanae" loading="lazy" width="280" height="600"></figure>
+        <figure class="reveal" style="--d:.16s"><img src="/assets/corrida.webp" alt="Paciente em treino de corrida ao ar livre" loading="lazy" width="501" height="748"></figure>
+      </div>
+      <div class="ig-line reveal"><span>Mais bastidores, dicas e resultados no nosso Instagram.</span><a class="btn btn-line" href="https://www.instagram.com/espacohumanae/" target="_blank" rel="noopener"><svg><use href="#ig"/></svg>@espacohumanae</a></div>
+    </div>
+  </section>
+
+  <section id="onde" class="local">
+    <div class="wrap local-grid">
+      <div>
+        <span class="tag reveal">Onde estamos</span>
+        <h2 class="h2 reveal">No Dom Bosco, <em class="acc">em BH.</em></h2>
+        <div class="info reveal">
+          <div><svg><use href="#pin"/></svg><p><b>Rua João de Carvalho, 50</b><span>Dom Bosco · Belo Horizonte, MG</span></p></div>
+          <div><svg><use href="#wa"/></svg><p><b>(31) 98114-0771</b><span>Agendamentos pelo WhatsApp</span></p></div>
+          <div><svg><use href="#ig"/></svg><p><b>@espacohumanae</b><span>Acompanhe no Instagram</span></p></div>
+        </div>
+        <div class="ctas reveal">
+          <a class="btn btn-main wa" href="#" target="_blank" rel="noopener" data-msg="Olá! Vim pelo site e quero agendar uma avaliação no Espaço Humanae."><svg><use href="#wa"/></svg>Agendar avaliação</a>
+          <a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Jo%C3%A3o+de+Carvalho%2C+50+Dom+Bosco+Belo+Horizonte" target="_blank" rel="noopener">Abrir no mapa</a>
+        </div>
+      </div>
+      <div class="map reveal">
+        <iframe title="Mapa do Espaço Humanae" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Rua%20Jo%C3%A3o%20de%20Carvalho%2C%2050%20-%20Dom%20Bosco%2C%20Belo%20Horizonte%20-%20MG&amp;z=16&amp;output=embed"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <section id="duvidas">
+    <div class="wrap">
+      <span class="tag reveal">Dúvidas</span>
+      <h2 class="h2 reveal">Perguntas <em class="acc">frequentes</em></h2>
+      <div class="faq reveal">
+        <details><summary>Por onde eu começo?</summary><p>Pela avaliação. Nela entendemos o seu momento, a sua dor ou o seu objetivo, e indicamos quais áreas fazem sentido para você.</p></details>
+        <details><summary>Preciso fazer todas as especialidades?</summary><p>Não. Você pode fazer só o que precisa. A vantagem de estar tudo no mesmo lugar é que, quando faz sentido combinar, a equipe já trabalha junta.</p></details>
+        <details><summary>Vocês atendem quem nunca treinou?</summary><p>Sim. Atendemos desde quem está começando ou voltando depois de uma lesão até atletas buscando performance.</p></details>
+        <details><summary>Como faço para agendar?</summary><p>Pelo WhatsApp (31) 98114-0771. É só tocar em qualquer botão de agendar nesta página que a mensagem já vai pronta.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="final">
+    <img class="tree" src="/assets/logo-arvore.webp" alt="" aria-hidden="true">
+    <div class="wrap">
+      <span class="tag reveal">Seu próximo passo</span>
+      <h2 class="reveal">Transformar vidas é o <em class="acc">nosso maior lema.</em></h2>
+      <p class="lead reveal">Se você sente que precisa reorganizar a sua saúde e não sabe por onde começar, a gente te ajuda.</p>
+      <div class="ctas reveal">
+        <a class="btn btn-main wa" href="#" target="_blank" rel="noopener" data-msg="Olá! Vim pelo site e quero agendar uma avaliação no Espaço Humanae."><svg><use href="#wa"/></svg>Agendar pelo WhatsApp<span class="arr">→</span></a>
+        <a class="btn btn-line" href="https://www.instagram.com/espacohumanae/" target="_blank" rel="noopener"><svg><use href="#ig"/></svg>@espacohumanae</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="#topo"><img src="/assets/logo-arvore.webp" alt="" width="46" height="46"><span><b>Espaço Humanae</b><small>Rua João de Carvalho, 50 · Dom Bosco · BH</small></span></a>
+    <div class="flinks"><a class="wa" href="#" target="_blank" rel="noopener" data-msg="Olá! Vim pelo site do Espaço Humanae.">WhatsApp (31) 98114-0771</a><a href="https://www.instagram.com/espacohumanae/" target="_blank" rel="noopener">Instagram</a></div>
+    <span>© 2026 Espaço Humanae</span>
+  </div>
+</footer>
+
+<div class="dock" id="dock"><div class="inner"><img src="/assets/logo-arvore.webp" alt="" width="34" height="34"><p><b>Agende sua avaliação</b>Resposta rápida no WhatsApp</p><a class="btn btn-main wa" href="#" target="_blank" rel="noopener" data-msg="Olá! Vim pelo site e quero agendar uma avaliação no Espaço Humanae."><svg><use href="#wa"/></svg>Agendar</a></div></div>
+
+<script>
+const WHATS="5531981140771";
+document.querySelectorAll("a.wa").forEach(a=>{a.href="https://wa.me/"+WHATS+"?text="+encodeURIComponent(a.dataset.msg||"Olá!")});
+document.documentElement.classList.add("js");
+const band=document.getElementById("band");band.innerHTML+=band.innerHTML;
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.remove("pending");io.unobserve(e.target)}}),{rootMargin:"0px 0px -8% 0px"});
+document.querySelectorAll(".reveal").forEach(el=>{if(el.getBoundingClientRect().top>innerHeight*.92){el.classList.add("pending");io.observe(el)}});
+const nav=document.getElementById("nav"),dock=document.getElementById("dock"),fin=document.querySelector(".final");
+function onScroll(){const y=scrollY;nav.classList.toggle("scrolled",y>10);
+document.querySelectorAll(".reveal.pending").forEach(el=>{if(el.getBoundingClientRect().top<innerHeight)el.classList.remove("pending")});
+const f=fin.getBoundingClientRect();dock.classList.toggle("show",y>innerHeight*.8&&f.top>innerHeight*.6)}
+addEventListener("scroll",onScroll,{passive:true});onScroll();
+</script>
+</body>
+</html>
