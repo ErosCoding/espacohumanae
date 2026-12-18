@@ -1,0 +1,530 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Igor Vieira · Nutrição e treino de força</title>
+<meta name="description" content="Igor Vieira, nutricionista, personal trainer e professor universitário em Belo Horizonte. Nutrição e treino de força planejados juntos, com foco em mulheres 40+ e climatério. Online e presencial.">
+<meta property="og:title" content="Igor Vieira · Nutrição e treino de força planejados juntos">
+<meta property="og:description" content="Um plano só para alimentação e treino. Mulheres 40+ e climatério, reabilitação e performance. Belo Horizonte e online.">
+<meta property="og:image" content="/assets/palco-mulher40.webp">
+<meta name="theme-color" content="#f4f6f5">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23157a76'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='34' text-anchor='middle' fill='%23fff'%3EIV%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Hanken+Grotesk:wght@400;500;600;700&display=swap">
+<style>
+:root{
+  --paper:#f4f6f5;--card:#fff;--ink:#10282c;--muted:#51676a;--line:#d6dfdd;
+  --teal:#157a76;--teal-700:#0f5c59;--mint:#d3e9e4;--mint-50:#e8f3f0;--stone:#e7e3db;
+  --f-head:"Newsreader",Georgia,serif;--f-body:"Hanken Grotesk",system-ui,sans-serif;
+  --ease:cubic-bezier(.2,.7,.2,1);--r:22px;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 18px/1.6 var(--f-body);-webkit-font-smoothing:antialiased;overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:var(--f-head);font-weight:500;line-height:1.04;letter-spacing:-.02em;margin:0;text-wrap:balance}
+p{margin:0}
+:focus-visible{outline:3px solid var(--teal);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:16px;top:-60px;background:var(--ink);color:#fff;padding:10px 16px;border-radius:10px;z-index:99;text-decoration:none}
+.skip:focus{top:12px}
+.wrap{width:100%;max-width:1320px;margin:0 auto;padding-inline:max(20px,clamp(20px,4.5vw,64px),env(safe-area-inset-left))}
+section{padding-block:clamp(72px,10vw,140px)}
+.h2{font-size:clamp(38px,5vw,68px)}
+.lead{font-size:clamp(18px,1.5vw,21px);color:var(--muted);max-width:36em}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 26px;border-radius:999px;font:600 16px/1 var(--f-body);text-decoration:none;border:1.5px solid transparent;transition:background .2s,color .2s,border-color .2s,scale .15s;touch-action:manipulation;cursor:pointer}
+.btn:active{scale:.98}
+.btn-p{background:var(--teal);color:#fff}
+.btn-p:hover{background:var(--teal-700)}
+.btn-o{border-color:var(--ink);color:var(--ink);background:transparent}
+.btn-o:hover{background:var(--ink);color:#fff}
+.btn svg{width:20px;height:20px;flex:none}
+
+/* Nav */
+.nav{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--paper) 88%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);transition:box-shadow .3s}
+.nav.scrolled{box-shadow:0 1px 0 var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:76px;gap:24px}
+.brand{display:flex;flex-direction:column;text-decoration:none;line-height:1.1}
+.brand b{font:600 22px/1 var(--f-head);letter-spacing:-.01em}
+.brand span{font-size:13px;color:var(--muted);margin-top:4px}
+.nav ul{display:flex;gap:28px;list-style:none;margin:0;padding:0}
+.nav ul a{text-decoration:none;font-size:15px;font-weight:500;color:var(--muted)}
+.nav ul a:hover{color:var(--ink)}
+.nav .btn{min-height:44px;padding:0 20px;font-size:15px}
+@media (max-width:960px){.nav ul{display:none}}
+@media (max-width:520px){.nav .btn span{display:none}.nav .btn{width:44px;padding:0;justify-content:center}}
+
+/* Hero */
+.hero{padding-block:clamp(28px,5vw,72px) clamp(64px,8vw,110px)}
+.hero .wrap{display:grid;grid-template-columns:7fr 5fr;gap:clamp(32px,5vw,80px);align-items:center}
+.hero h1{font-size:clamp(46px,6.4vw,96px);font-weight:500}
+.hero .lead{margin-top:28px}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px}
+.creds{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 32px;margin:48px 0 0;padding:28px 0 0;border-top:1px solid var(--line);max-width:620px}
+.creds div{font-size:15px;color:var(--muted);line-height:1.4}
+.creds dt{font:600 17px/1.3 var(--f-body);color:var(--ink);margin-bottom:2px}
+.creds dd{margin:0}
+.portrait{position:relative;margin:0}
+.portrait .ph{border-radius:28px;overflow:hidden;aspect-ratio:4/5;background:var(--stone)}
+.portrait .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.portrait figcaption{position:absolute;left:-28px;bottom:32px;max-width:260px;background:var(--card);border-radius:16px;padding:16px 18px;font-size:14px;line-height:1.45;color:var(--muted);box-shadow:0 18px 40px -18px rgba(16,40,44,.35)}
+.portrait figcaption b{display:block;color:var(--ink);font-size:15px;margin-bottom:2px}
+@media (max-width:900px){
+  .hero .wrap{grid-template-columns:1fr}
+  .portrait{order:-1}
+  .portrait .ph{aspect-ratio:auto;height:min(58svh,520px)}
+  .portrait figcaption{left:12px;bottom:12px;right:12px;max-width:none}
+  .creds{margin-top:36px}
+}
+
+/* Um plano só */
+.plan{background:var(--ink);color:#e9f1ef}
+.plan .wrap{display:grid;grid-template-columns:5fr 7fr;gap:clamp(40px,6vw,96px);align-items:center}
+.plan .h2{color:#fff}
+.plan .lead{color:#a9bfbc;margin-top:24px}
+.plan ul{list-style:none;padding:0;margin:32px 0 0;display:grid;gap:14px}
+.plan li{display:flex;gap:14px;align-items:flex-start;color:#d4e3e0}
+.plan li svg{flex:none;width:22px;height:22px;margin-top:3px;color:#7fd1c6}
+.sheet{background:#f8faf9;color:var(--ink);border-radius:24px;padding:clamp(20px,2.6vw,34px);box-shadow:0 40px 80px -40px rgba(0,0,0,.6)}
+.sheet-h{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.sheet-h b{font:600 24px/1.1 var(--f-head)}
+.sheet-h span{font-size:13px;color:var(--muted)}
+.sheet table{width:100%;border-collapse:collapse;margin-top:6px}
+.sheet th{text-align:left;font:600 13px/1 var(--f-body);color:var(--muted);padding:14px 8px 10px}
+.sheet td{padding:14px 8px;border-top:1px solid var(--line);vertical-align:top;font-size:15px;line-height:1.4}
+.sheet td:first-child{font-weight:700;width:56px;color:var(--teal)}
+.sheet td.t{width:40%}
+.sheet tr td.n{position:relative}
+.sheet .link{display:inline-block;font-size:12px;font-weight:600;color:var(--teal-700);background:var(--mint-50);border-radius:6px;padding:2px 7px;margin-top:6px}
+.sheet-f{margin-top:14px;font-size:13px;color:var(--muted)}
+@media (max-width:900px){.plan .wrap{grid-template-columns:1fr}}
+@media (max-width:560px){.sheet th:first-child,.sheet td:first-child{width:40px}.sheet td{font-size:14px;padding:12px 6px}}
+
+/* Para quem */
+.who-main{display:grid;grid-template-columns:6fr 6fr;gap:clamp(32px,5vw,80px);align-items:center;margin-top:56px}
+.who-main .ph{border-radius:var(--r);overflow:hidden;aspect-ratio:16/11;background:var(--stone)}
+.who-main .ph img{width:100%;height:100%;object-fit:cover;object-position:40% 50%}
+.who-main h3{font-size:clamp(30px,3.2vw,44px)}
+.who-main p{margin-top:18px;color:var(--muted)}
+.ticks{list-style:none;padding:0;margin:26px 0 0;display:grid;gap:12px}
+.ticks li{display:flex;gap:12px;align-items:flex-start}
+.ticks svg{flex:none;width:22px;height:22px;color:var(--teal);margin-top:3px}
+.who-more{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:clamp(48px,6vw,80px)}
+.who-more article{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:clamp(26px,3vw,40px)}
+.who-more h3{font-size:clamp(26px,2.4vw,34px)}
+.who-more p{margin-top:12px;color:var(--muted)}
+@media (max-width:900px){.who-main,.who-more{grid-template-columns:1fr}}
+
+/* Autoridade */
+.auth{background:var(--mint-50)}
+.auth-top{display:grid;grid-template-columns:6fr 5fr;gap:clamp(32px,5vw,80px);align-items:end}
+.auth-top .lead{margin-top:0}
+.stage{margin:56px 0 0;position:relative;border-radius:28px;overflow:hidden;background:var(--stone)}
+.stage img{width:100%;aspect-ratio:16/8;object-fit:cover;object-position:50% 40%}
+.stage figcaption{position:absolute;left:0;right:0;bottom:0;padding:60px clamp(20px,3vw,40px) clamp(18px,2.4vw,30px);color:#fff;font-size:15px;background:linear-gradient(transparent,rgba(8,24,27,.78))}
+.stage figcaption b{display:block;font:500 clamp(22px,2.2vw,30px)/1.15 var(--f-head);margin-bottom:4px}
+.events{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:20px}
+.ev{margin:0;background:var(--card);border-radius:var(--r);overflow:hidden}
+.ev .ph{aspect-ratio:3/2;overflow:hidden;background:var(--stone)}
+.ev img{width:100%;height:100%;object-fit:cover;transition:scale .7s var(--ease)}
+.ev:hover img{scale:1.03}
+.ev figcaption{padding:20px 22px 24px}
+.ev b{display:block;font:500 22px/1.2 var(--f-head)}
+.ev span{display:block;margin-top:6px;font-size:15px;color:var(--muted);line-height:1.45}
+.teach{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:56px;padding-top:40px;border-top:1px solid #bfd8d2}
+.teach b{display:block;font:500 clamp(24px,2.2vw,30px)/1.15 var(--f-head)}
+.teach span{display:block;margin-top:8px;font-size:15px;color:var(--muted);line-height:1.45}
+@media (max-width:900px){.auth-top{grid-template-columns:1fr}.events{grid-template-columns:1fr}.teach{grid-template-columns:1fr 1fr}.stage img{aspect-ratio:4/3}}
+@media (max-width:520px){.teach{grid-template-columns:1fr}}
+
+/* Vídeos */
+.vids{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:48px}
+.vid{margin:0}
+.vid button,.vid iframe{display:block;width:100%;aspect-ratio:9/16;border:0;border-radius:var(--r);overflow:hidden;background:var(--ink)}
+.vid button{position:relative;padding:0;cursor:pointer}
+.vid button img{width:100%;height:100%;object-fit:cover;transition:scale .7s var(--ease),opacity .3s}
+.vid button:hover img{scale:1.03}
+.vid .play{position:absolute;left:50%;top:50%;translate:-50% -50%;width:76px;height:76px;border-radius:50%;background:rgba(255,255,255,.92);display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.3);transition:scale .2s}
+.vid button:hover .play{scale:1.06}
+.vid .play svg{width:26px;height:26px;margin-left:4px;color:var(--ink)}
+.vid figcaption{margin-top:14px;font:500 21px/1.25 var(--f-head)}
+@media (max-width:900px){.vids{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:min(72vw,300px);overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:max(20px,clamp(20px,4.5vw,64px));padding-bottom:8px;margin-inline:calc(-1 * max(20px,clamp(20px,4.5vw,64px)));padding-inline:max(20px,clamp(20px,4.5vw,64px))}.vid{scroll-snap-align:start}}
+
+/* Depoimentos */
+.revs{columns:3 300px;column-gap:20px;margin-top:48px}
+.rv{break-inside:avoid;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:26px;margin:0 0 20px}
+.rv p{font:400 21px/1.4 var(--f-head)}
+.rv footer{display:flex;align-items:center;gap:12px;margin-top:18px;font-size:15px}
+.rv .av{width:40px;height:40px;border-radius:50%;flex:none;display:grid;place-items:center;color:#fff;font-weight:700;object-fit:cover}
+.rv footer span{color:var(--muted);display:block;font-size:13px}
+.gnote{margin-top:12px;font-size:15px;color:var(--muted)}
+
+/* Como funciona */
+.steps{list-style:none;padding:0;margin:56px 0 0;display:grid;grid-template-columns:repeat(4,1fr);gap:20px;counter-reset:s}
+.steps li{counter-increment:s;padding-top:24px;border-top:2px solid var(--ink)}
+.steps li::before{content:counter(s);display:block;font:500 44px/1 var(--f-head);color:var(--teal);margin-bottom:18px}
+.steps b{display:block;font:600 19px/1.3 var(--f-body)}
+.steps span{display:block;margin-top:8px;color:var(--muted);font-size:16px}
+@media (max-width:900px){.steps{grid-template-columns:1fr 1fr;gap:36px 20px}}
+@media (max-width:520px){.steps{grid-template-columns:1fr}}
+
+/* Onde */
+.places{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:48px}
+.place{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:30px;display:flex;flex-direction:column}
+.place h3{font-size:28px}
+.place p{margin-top:10px;color:var(--muted);flex:1}
+.place a{margin-top:22px;font-weight:600;color:var(--teal-700);text-decoration-thickness:1.5px;text-underline-offset:4px}
+@media (max-width:900px){.places{grid-template-columns:1fr}}
+
+/* Agendar */
+.book{background:var(--ink);color:#e9f1ef}
+.book .wrap{display:grid;grid-template-columns:5fr 6fr;gap:clamp(40px,6vw,96px);align-items:start}
+.book .h2{color:#fff}
+.book .lead{color:#a9bfbc;margin-top:22px}
+.quiz{background:#f8faf9;color:var(--ink);border-radius:26px;padding:clamp(22px,3vw,38px)}
+.prog{display:flex;gap:6px;margin-bottom:26px}
+.prog i{flex:1;height:4px;border-radius:4px;background:var(--line);transition:background .3s}
+.prog i.done{background:var(--teal)}
+.q{display:none}
+.q.on{display:block}
+.q legend{font:500 28px/1.15 var(--f-head);padding:0;margin-bottom:6px}
+.q fieldset{border:0;margin:0;padding:0;min-width:0}
+.q .hint{font-size:15px;color:var(--muted);margin-bottom:20px}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.opts button{min-height:64px;text-align:left;padding:14px 16px;border-radius:14px;border:1.5px solid var(--line);background:#fff;font:600 16px/1.25 var(--f-body);color:var(--ink);cursor:pointer;transition:border-color .2s,background .2s}
+.opts button small{display:block;font-weight:400;font-size:13px;color:var(--muted);margin-top:3px}
+.opts button:hover{border-color:var(--teal)}
+.opts button[aria-pressed="true"]{border-color:var(--teal);background:var(--mint-50)}
+.name{margin-top:18px}
+.name label{display:block;font-size:14px;font-weight:600;margin-bottom:6px}
+.name input{width:100%;min-height:52px;border-radius:12px;border:1.5px solid var(--line);padding:0 16px;font:400 17px var(--f-body);background:#fff}
+.name input:focus{outline:none;border-color:var(--teal)}
+.qnav{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:24px}
+.qnav .back{background:none;border:0;font:600 15px var(--f-body);color:var(--muted);cursor:pointer;padding:12px 0}
+@media (max-width:900px){.book .wrap{grid-template-columns:1fr}}
+@media (max-width:420px){.opts{grid-template-columns:1fr}}
+
+/* FAQ */
+.faq .wrap{display:grid;grid-template-columns:4fr 7fr;gap:clamp(32px,5vw,80px)}
+.faq details{border-top:1px solid var(--line)}
+.faq details:last-child{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;padding:24px 0;font:600 19px/1.35 var(--f-body)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font:400 28px/1 var(--f-body);color:var(--teal);transition:rotate .25s}
+.faq details[open] summary::after{rotate:45deg}
+.faq details p{padding:0 0 24px;color:var(--muted);max-width:40em}
+@media (max-width:900px){.faq .wrap{grid-template-columns:1fr}}
+
+/* Final + footer */
+.final{padding-block:clamp(80px,10vw,140px);text-align:left}
+.final .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:32px}
+.final h2{font-size:clamp(40px,5.6vw,80px);max-width:12ch}
+footer.site{border-top:1px solid var(--line);padding-block:36px 110px;font-size:15px;color:var(--muted)}
+footer.site .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
+footer.site a{color:var(--ink)}
+
+/* Barra móvel */
+.dock{position:fixed;left:12px;right:12px;bottom:max(12px,env(safe-area-inset-bottom));z-index:40;display:none;translate:0 140%;transition:translate .35s var(--ease)}
+.dock.show{translate:0 0}
+.dock .btn{width:100%;justify-content:center;box-shadow:0 14px 34px -10px rgba(16,40,44,.5)}
+@media (max-width:760px){.dock{display:block}}
+
+/* Revelação única do hero */
+@media (prefers-reduced-motion:no-preference){
+  .js .hero h1,.js .hero .lead,.js .hero .ctas,.js .hero .creds{opacity:0;translate:0 18px;animation:up .9s var(--ease) forwards}
+  .js .hero .lead{animation-delay:.12s}.js .hero .ctas{animation-delay:.22s}.js .hero .creds{animation-delay:.32s}
+  .js .portrait .ph{clip-path:inset(100% 0 0 0 round 28px);animation:wipe 1.1s var(--ease) .1s forwards}
+  .js .sheet tr{opacity:0;translate:-10px 0;transition:opacity .5s,translate .5s var(--ease)}
+  .js .sheet.in tr{opacity:1;translate:0 0}
+  .js .sheet.in tr:nth-child(2){transition-delay:.08s}.js .sheet.in tr:nth-child(3){transition-delay:.16s}.js .sheet.in tr:nth-child(4){transition-delay:.24s}.js .sheet.in tr:nth-child(5){transition-delay:.32s}.js .sheet.in tr:nth-child(6){transition-delay:.4s}
+}
+@keyframes up{to{opacity:1;translate:0 0}}
+@keyframes wipe{to{clip-path:inset(0 0 0 0 round 28px)}}
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></symbol>
+  <symbol id="ok" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="m5 12.5 4.2 4.2L19 7"/></symbol>
+</svg>
+
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="brand" href="#"><b>Igor Vieira</b><span>Nutrição e treino de força</span></a>
+    <nav aria-label="Principal"><ul>
+      <li><a href="#plano">Como eu trabalho</a></li>
+      <li><a href="#para-quem">Para quem</a></li>
+      <li><a href="#palestras">Palestras e aulas</a></li>
+      <li><a href="#onde">Onde atendo</a></li>
+    </ul></nav>
+    <a class="btn btn-p" href="#agendar"><svg aria-hidden="true"><use href="#wa"/></svg><span>Agendar consulta</span></a>
+  </div>
+</header>
+
+<main id="conteudo" tabindex="-1">
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <h1>Nutrição e treino de força, planejados juntos.</h1>
+      <p class="lead">Sou nutricionista, personal trainer e professor universitário. Monto a sua alimentação e o seu treino como um plano só, para você não precisar conciliar duas orientações diferentes. Atendo principalmente mulheres a partir dos 40 anos e no climatério.</p>
+      <div class="ctas">
+        <a class="btn btn-p" href="#agendar"><svg aria-hidden="true"><use href="#wa"/></svg>Agendar consulta</a>
+        <a class="btn btn-o" href="#plano">Entender o método</a>
+      </div>
+      <dl class="creds">
+        <div><dt>Nutrição e Educação Física</dt><dd>Formação nas duas áreas, com 6 pós-graduações</dd></div>
+        <div><dt>Professor universitário</dt><dd>Mestrando em nutrição, atividade física e esporte</dd></div>
+        <div><dt>Mais de 10 anos</dt><dd>e mais de 250 pacientes no Brasil e no exterior</dd></div>
+        <div><dt>Online e em BH</dt><dd>Savassi e Dom Bosco</dd></div>
+      </dl>
+    </div>
+    <figure class="portrait">
+      <div class="ph"><img src="/assets/retrato.webp" alt="Igor Vieira, de blazer claro, sorrindo" width="737" height="921" fetchpriority="high"></div>
+      <figcaption><b>Palestrante em congressos de saúde</b>Saúde da mulher 40+, climatério, nutrição e treinamento.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="plan" id="plano">
+  <div class="wrap">
+    <div>
+      <h2 class="h2">Um plano, não dois.</h2>
+      <p class="lead">Quando a dieta vem de um profissional e o treino de outro, quem faz os dois conversarem é você. Comigo, a alimentação já nasce pensada para o treino daquele dia, e o treino respeita a sua energia, o seu sono e a sua recuperação.</p>
+      <ul>
+        <li><svg aria-hidden="true"><use href="#ok"/></svg>Uma avaliação só, com composição corporal, exames e rotina</li>
+        <li><svg aria-hidden="true"><use href="#ok"/></svg>Treino de força progressivo, montado para a sua fase de vida</li>
+        <li><svg aria-hidden="true"><use href="#ok"/></svg>Ajustes nos dois ao mesmo tempo, conforme o seu resultado</li>
+      </ul>
+    </div>
+    <figure class="sheet" id="sheet" style="margin:0">
+      <div class="sheet-h"><b>A sua semana</b><span>exemplo ilustrativo</span></div>
+      <table>
+        <thead><tr><th scope="col">Dia</th><th scope="col">Treino</th><th scope="col">Alimentação</th></tr></thead>
+        <tbody>
+          <tr><td>Seg</td><td class="t">Força: pernas e glúteos</td><td class="n">Mais carboidrato no almoço e no pós-treino<br><span class="link">ligado ao treino</span></td></tr>
+          <tr><td>Ter</td><td class="t">Caminhada de 30 minutos</td><td class="n">Proteína distribuída em 4 refeições</td></tr>
+          <tr><td>Qua</td><td class="t">Força: costas, peito e braços</td><td class="n">Lanche leve antes do treino<br><span class="link">ligado ao treino</span></td></tr>
+          <tr><td>Qui</td><td class="t">Mobilidade e descanso</td><td class="n">Jantar mais cedo para dormir melhor</td></tr>
+          <tr><td>Sex</td><td class="t">Força: corpo inteiro</td><td class="n">Pós-treino com proteína e carboidrato<br><span class="link">ligado ao treino</span></td></tr>
+        </tbody>
+      </table>
+      <figcaption class="sheet-f">Cada linha é ajustada junto: se o treino muda, a alimentação acompanha.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="para-quem">
+  <div class="wrap">
+    <h2 class="h2">Para quem é o acompanhamento.</h2>
+    <div class="who-main">
+      <div class="ph"><img src="/assets/sf360-menopausa.webp" alt="Igor Vieira palestrando sobre menopausa no evento Saúde Feminina 360" width="1456" height="818" loading="lazy"></div>
+      <div>
+        <h3>Mulheres 40+ e no climatério</h3>
+        <p>Nessa fase o corpo perde músculo mais rápido, a gordura tende a se concentrar na barriga, e o sono e a disposição mudam. Treino de força bem dosado e uma alimentação ajustada a esse momento são as ferramentas com mais evidência para atravessar esse período com força e autonomia.</p>
+        <ul class="ticks">
+          <li><svg aria-hidden="true"><use href="#ok"/></svg>Preservar e ganhar massa muscular</li>
+          <li><svg aria-hidden="true"><use href="#ok"/></svg>Reduzir gordura abdominal sem dieta radical</li>
+          <li><svg aria-hidden="true"><use href="#ok"/></svg>Mais energia, sono e disposição no dia a dia</li>
+          <li><svg aria-hidden="true"><use href="#ok"/></svg>Cuidar de ossos e coração, junto com o seu médico</li>
+        </ul>
+      </div>
+    </div>
+    <div class="who-more">
+      <article>
+        <h3>Reabilitação</h3>
+        <p>Para voltar a treinar depois de uma lesão, cirurgia ou período parado. O treino é progressivo e, quando preciso, feito em parceria com fisioterapia.</p>
+      </article>
+      <article>
+        <h3>Performance</h3>
+        <p>Para corredores e atletas que querem render mais, com carga de treino, recuperação e nutrição esportiva planejadas no mesmo calendário.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="auth" id="palestras">
+  <div class="wrap">
+    <div class="auth-top">
+      <h2 class="h2">O que eu ensino em sala é o que aplico no consultório.</h2>
+      <p class="lead">Dou aula na graduação, pesquiso no mestrado e levo esse conteúdo para congressos e simpósios. No acompanhamento, isso vira decisões baseadas em evidência, explicadas de um jeito simples.</p>
+    </div>
+    <figure class="stage">
+      <img src="/assets/conufe-plateia.webp" alt="Igor Vieira falando para um auditório lotado no CONUFE 2026" width="1456" height="818" loading="lazy">
+      <figcaption><b>CONUFE 2026</b>Palestra sobre treinamento e nutrição para um auditório lotado na Faminas.</figcaption>
+    </figure>
+    <div class="events">
+      <figure class="ev">
+        <div class="ph"><img src="/assets/palco-mulher40.webp" alt="Igor Vieira no palco do Simpósio Saúde da Mulher 40+, com slide sobre pós-menopausa" width="1456" height="818" loading="lazy"></div>
+        <figcaption><b>Simpósio Saúde da Mulher 40+</b><span>UniBH. Climatério, menopausa e o papel do exercício e da nutrição.</span></figcaption>
+      </figure>
+      <figure class="ev">
+        <div class="ph"><img src="/assets/sf360-abertura.webp" alt="Igor Vieira com microfone na abertura do Saúde Feminina 360" width="1456" height="818" loading="lazy" style="object-position:30% 50%"></div>
+        <figcaption><b>Saúde Feminina 360</b><span>Evento que une exercício, nutrição e medicina integrativa para repensar o cuidado com a saúde da mulher.</span></figcaption>
+      </figure>
+      <figure class="ev">
+        <div class="ph"><img src="/assets/conufe-aula.webp" alt="Igor Vieira apontando para o slide durante palestra" width="1456" height="818" loading="lazy" style="object-position:60% 40%"></div>
+        <figcaption><b>Sala de aula</b><span>Professor universitário, formando os próximos nutricionistas e profissionais de educação física.</span></figcaption>
+      </figure>
+    </div>
+    <div class="teach">
+      <div><b>Professor</b><span>universitário na área da saúde</span></div>
+      <div><b>Mestrando</b><span>em nutrição, atividade física e esporte</span></div>
+      <div><b>6 pós-graduações</b><span>em nutrição e treinamento</span></div>
+      <div><b>Duas formações</b><span>Nutrição e Educação Física</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="videos">
+  <div class="wrap">
+    <h2 class="h2">Trechos das palestras.</h2>
+    <p class="lead" style="margin-top:20px">Alguns minutos para conhecer como eu explico cada assunto.</p>
+    <div class="vids">
+      <figure class="vid"><button type="button" data-id="1FB23jWUcG18wLrN56eMYgCH4_OJ-qwgU" aria-label="Assistir: Fadiga no climatério"><img src="/assets/v-fadiga.webp" alt="" width="468" height="840" loading="lazy"><span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7 4.5v15l13-7.5z"/></svg></span></button><figcaption>Fadiga no climatério</figcaption></figure>
+      <figure class="vid"><button type="button" data-id="1g0iZEJpr344ehorWYfjW8nsvuY-9-Qht" aria-label="Assistir: Nutrição e treino para a longevidade"><img src="/assets/v-dupla.webp" alt="" width="469" height="840" loading="lazy"><span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7 4.5v15l13-7.5z"/></svg></span></button><figcaption>Nutrição e treino para a longevidade</figcaption></figure>
+      <figure class="vid"><button type="button" data-id="11jUs4SKC0Dni-IzNia9ee7_pzsdG1ffY" aria-label="Assistir: Nutrição comportamental"><img src="/assets/v-mulher.webp" alt="" width="468" height="840" loading="lazy"><span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7 4.5v15l13-7.5z"/></svg></span></button><figcaption>Nutrição comportamental</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="reviews" id="depoimentos" style="padding-top:0">
+  <div class="wrap">
+    <h2 class="h2">O que os pacientes dizem.</h2>
+    <p class="gnote">Avaliações reais publicadas no Google.</p>
+    <div class="revs" id="revs"></div>
+  </div>
+</section>
+
+<section style="padding-top:0" id="como">
+  <div class="wrap">
+    <h2 class="h2">Da primeira consulta ao resultado.</h2>
+    <ol class="steps">
+      <li><b>Avaliação</b><span>Histórico, rotina, exames, objetivo e avaliação corporal numa conversa só.</span></li>
+      <li><b>Plano integrado</b><span>Alimentação e treino de força montados juntos, para a sua fase e a sua agenda.</span></li>
+      <li><b>Acompanhamento</b><span>Suporte pelo WhatsApp e ajustes frequentes nos dois planos ao mesmo tempo.</span></li>
+      <li><b>Reavaliação</b><span>Medimos a evolução e subimos para a próxima etapa.</span></li>
+    </ol>
+  </div>
+</section>
+
+<section style="padding-top:0" id="onde">
+  <div class="wrap">
+    <h2 class="h2">Onde eu atendo.</h2>
+    <div class="places">
+      <article class="place"><h3>Online</h3><p>Consulta por vídeo, plano no celular e o mesmo acompanhamento de quem vem ao consultório. Brasil e exterior.</p><a href="#agendar">Agendar online</a></article>
+      <article class="place"><h3>Savassi</h3><p>Clínica Solis Medicina Integrativa<br>Av. Getúlio Vargas, 668</p><a href="https://www.google.com/maps/search/?api=1&amp;query=Av.+Get%C3%BAlio+Vargas%2C+668+Savassi+Belo+Horizonte" target="_blank" rel="noopener">Ver no mapa</a></article>
+      <article class="place"><h3>Dom Bosco</h3><p>Espaço Humanae<br>Rua João de Carvalho, 50</p><a href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Jo%C3%A3o+de+Carvalho%2C+50+Dom+Bosco+Belo+Horizonte" target="_blank" rel="noopener">Ver no mapa</a></article>
+    </div>
+  </div>
+</section>
+
+<section class="book" id="agendar">
+  <div class="wrap">
+    <div>
+      <h2 class="h2">Agende a sua consulta.</h2>
+      <p class="lead">Responda três perguntas e a mensagem chega pronta no WhatsApp. A equipe responde com os horários disponíveis.</p>
+    </div>
+    <div class="quiz">
+      <div class="prog" aria-hidden="true"><i></i><i></i><i></i></div>
+      <div class="q on"><fieldset><legend>Qual é o seu objetivo principal?</legend><p class="hint">Escolha o que mais pesa hoje.</p>
+        <div class="opts" data-name="objetivo">
+          <button type="button">Climatério e menopausa<small>energia, peso, força</small></button>
+          <button type="button">Emagrecer com saúde<small>sem dieta radical</small></button>
+          <button type="button">Ganhar força e massa<small>treino de força</small></button>
+          <button type="button">Reabilitação<small>voltar a treinar</small></button>
+          <button type="button">Performance<small>corrida e esporte</small></button>
+          <button type="button">Qualidade de vida<small>começar do zero</small></button>
+        </div></fieldset></div>
+      <div class="q"><fieldset><legend>O que você procura?</legend><p class="hint">Dá para mudar depois.</p>
+        <div class="opts" data-name="servico">
+          <button type="button">Nutrição e treino juntos<small>acompanhamento completo</small></button>
+          <button type="button">Só nutrição</button>
+          <button type="button">Só treino</button>
+          <button type="button">Ainda não sei</button>
+        </div></fieldset></div>
+      <div class="q"><fieldset><legend>Onde prefere ser atendida ou atendido?</legend><p class="hint">Online ou presencial em Belo Horizonte.</p>
+        <div class="opts" data-name="local">
+          <button type="button">Online<small>de qualquer lugar</small></button>
+          <button type="button">Savassi<small>Clínica Solis</small></button>
+          <button type="button">Dom Bosco<small>Espaço Humanae</small></button>
+        </div></fieldset>
+        <div class="name"><label for="nome">Seu nome (opcional)</label><input id="nome" autocomplete="given-name"></div></div>
+      <div class="qnav">
+        <button type="button" class="back" id="back" hidden>Voltar</button>
+        <a class="btn btn-p" id="send" href="#" target="_blank" rel="noopener" hidden><svg aria-hidden="true"><use href="#wa"/></svg>Enviar no WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="faq" id="duvidas">
+  <div class="wrap">
+    <h2 class="h2">Dúvidas comuns.</h2>
+    <div>
+      <details><summary>Por que nutrição e treino com o mesmo profissional?</summary><p>Porque um depende do outro. Quem monta os dois sabe quanto você treina, quando treina e como está se recuperando, e ajusta a alimentação a isso. Você não recebe orientações que se contradizem e não precisa fazer a ponte sozinha.</p></details>
+      <details><summary>Treino de força é seguro depois dos 40 e na menopausa?</summary><p>Sim, quando é bem prescrito. Começamos com cargas compatíveis com o seu momento, aumentamos aos poucos e adaptamos a qualquer dor ou limitação. Para essa fase, é um dos cuidados com mais evidência de benefício.</p></details>
+      <details><summary>O acompanhamento substitui o meu ginecologista ou a reposição hormonal?</summary><p>Não. Nutrição e treino complementam o cuidado médico. Se você faz ou pensa em fazer reposição hormonal, a decisão é com o seu médico, e o plano leva isso em conta.</p></details>
+      <details><summary>Atende quem nunca treinou?</summary><p>Atende. O treino é individual e começa do ponto em que você está, inclusive para quem nunca pisou numa academia.</p></details>
+      <details><summary>O atendimento online funciona igual ao presencial?</summary><p>Sim. A consulta é por vídeo e você recebe o mesmo plano, os mesmos ajustes e o mesmo suporte. Há pacientes acompanhados em todo o Brasil e no exterior.</p></details>
+      <details><summary>Posso fazer só a nutrição ou só o treino?</summary><p>Pode. Mas o resultado costuma ser melhor quando os dois andam juntos, porque um é ajustado ao outro.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="final">
+  <div class="wrap">
+    <h2>O primeiro passo é uma conversa.</h2>
+    <a class="btn btn-p" href="#agendar"><svg aria-hidden="true"><use href="#wa"/></svg>Agendar consulta</a>
+  </div>
+</section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <span>© 2026 Igor Vieira, nutricionista e personal trainer. Belo Horizonte.</span>
+    <span><a href="https://instagram.com/igorvieira_nutripersonal" target="_blank" rel="noopener">Instagram</a> &nbsp; <a class="wa" href="#">WhatsApp (31) 9418-6434</a></span>
+  </div>
+</footer>
+
+<div class="dock" id="dock"><a class="btn btn-p" href="#agendar"><svg aria-hidden="true"><use href="#wa"/></svg>Agendar consulta</a></div>
+
+<script>
+const WHATS="553194186434";
+const waLink=m=>"https://wa.me/"+WHATS+"?text="+encodeURIComponent(m);
+document.documentElement.classList.add("js");
+document.querySelectorAll("a.wa").forEach(a=>{a.href=waLink("Olá, Igor! Vi seu site e quero agendar uma consulta.");a.target="_blank";a.rel="noopener"});
+
+const REVIEWS=[
+  ["Bárbara Fonseca Novaes","#157a76","barbara","Faço consultoria on-line atualmente. Gosto muito do acompanhamento nutricional e de personal trainer."],
+  ["Talita Suelem","#a33b62","talita","Depois que comecei a treinar com o Igor meu joelho melhorou 100%."],
+  ["Aroldo Moreira","#1b7a5a","","Totalmente satisfeito. Tenho um atendimento personalizado que influencia diretamente no resultado."],
+  ["Meire Julieta","#5c6bc0","meire","Profissionais super capacitados e competentes! Trabalho individualizado, atenção ao aluno!"],
+  ["Guilherme Pocceschi","#c05a2a","","Atendimento personalizado e acompanhamento na instrução e realização dos exercícios. Nota 10."],
+  ["Elci Pereira Reis","#00897b","elci","Atendimento diferenciado, ambiente aconchegante."]
+];
+document.getElementById("revs").innerHTML=REVIEWS.map(([n,c,f,t])=>`<blockquote class="rv"><p>“${t}”</p><footer>${f?`<img class="av" src="/assets/rv-${f}.webp" alt="" width="40" height="40" loading="lazy">`:`<span class="av" style="background:${c}">${n[0]}</span>`}<div><b>${n}</b><span>Google</span></div></footer></blockquote>`).join("");
+
+/* Vídeos: carregam só ao clicar */
+document.querySelectorAll(".vid button").forEach(b=>b.addEventListener("click",()=>{const f=document.createElement("iframe");f.src="https://drive.google.com/file/d/"+b.dataset.id+"/preview";f.allow="autoplay; fullscreen";f.allowFullscreen=true;f.title=b.getAttribute("aria-label");b.replaceWith(f)}));
+
+/* Semana do plano */
+const sheet=document.getElementById("sheet");
+new IntersectionObserver((es,o)=>es.forEach(e=>{if(e.isIntersecting){sheet.classList.add("in");o.disconnect()}}),{threshold:.3}).observe(sheet);
+
+/* Nav e barra */
+const nav=document.getElementById("nav"),dock=document.getElementById("dock"),bk=document.getElementById("agendar");let tk=0;
+addEventListener("scroll",()=>{if(tk)return;tk=requestAnimationFrame(()=>{tk=0;nav.classList.toggle("scrolled",scrollY>10);const r=bk.getBoundingClientRect();dock.classList.toggle("show",scrollY>innerHeight*.8&&!(r.top<innerHeight&&r.bottom>0))})},{passive:true});
+
+/* Agendamento */
+const qs=[...document.querySelectorAll(".q")],prog=[...document.querySelectorAll(".prog i")],back=document.getElementById("back"),send=document.getElementById("send"),nome=document.getElementById("nome"),ans={};let cur=0;
+function msg(){const n=nome.value.trim();return `Olá, Igor! ${n?"Sou "+n+". ":""}Vi seu site e quero agendar uma consulta.\nObjetivo: ${ans.objetivo||"-"}\nProcuro: ${ans.servico||"-"}\nAtendimento: ${ans.local||"-"}`}
+function show(i){cur=i;qs.forEach((s,k)=>s.classList.toggle("on",k===i));prog.forEach((p,k)=>p.classList.toggle("done",k<i||(k===i&&!!ans[qs[k].querySelector(".opts").dataset.name])));back.hidden=i===0;send.hidden=!(i===2&&ans.local);send.href=waLink(msg())}
+document.querySelectorAll(".opts").forEach(g=>g.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;g.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));ans[g.dataset.name]=b.firstChild.textContent.trim();if(cur<2)setTimeout(()=>show(cur+1),220);else show(2)}));
+back.addEventListener("click",()=>show(cur-1));nome.addEventListener("input",()=>{send.href=waLink(msg())});
+</script>
+</body>
+</html>
